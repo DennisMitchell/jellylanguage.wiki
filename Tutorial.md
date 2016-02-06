@@ -72,18 +72,16 @@ Let’s call `v` the current value – initially, it’s the value described abo
 
 Then the following patterns are matched against, from top to bottom:
 
-                                     ┌───────────┬─────────┐
-                                     │ old chain │ new V   │
-                                     ╞═══════════╪═════════╡
-                                     │ + × 1 ... │ (v+ω)×1 │ *
-                                     │ + F ...   │ v+F(ω)  │
-                                     │ + 1 ...   │ v+1     │
-                                     │ 1 + ...   │ 1+v     │
-                                     │ + ...     │ v+ω     │
-                                     │ F ...     │ F(v)    │
-                                     └───────────┴─────────┘
-          (* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)
+| old chain | new `v` |
+|---|---|
+| `+ × 1 ...` | `(v+ω)×1`* |
+| `+ F ...` | `v+F(ω)` |
+| `+ 1 ...` | `v+1` |
+| `1 + ...` | `1+v` |
+| `+ ...` | `v+ω` |
+| `F ...` | `F(v)` |
 
+<sup>(* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)</sup>
 
 > Let’s try this out on the chain `+²×`.
 
@@ -108,18 +106,16 @@ These are basically like monadic chains, but this time, there are two arguments,
 
 This time, the patterns are
 
-                                     ┌───────────┬─────────┐
-                                     │ old chain │ new v   │
-                                     ╞═══════════╪═════════╡
-                                     │ + × 1 ... │ (v+ρ)×1 │ *
-                                     │ + × ...   │ v+(λ×ρ) │
-                                     │ + 1 ...   │ v+1     │
-                                     │ 1 + ...   │ 1+v     │
-                                     │ + ...     │ v+ρ     │
-                                     │ F ...     │ F(v)    │
-                                     └───────────┴─────────┘
-          (* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)
+| old chain | new `v` |
+|---|---|
+| `+ × 1 ...` | `(v+ρ)×1`* |
+| `+ × ...` │ `v+(λ×ρ)` |
+| `+ 1 ...` | `v+1` |
+| `1 + ...` | `1+v` |
+| `+ ...` | `v+ρ` |
+| `F ...` | `F(v)` |
 
+<sup>(* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)</sup>
 
 > Let’s try this out on the chain `+×÷H`.
 

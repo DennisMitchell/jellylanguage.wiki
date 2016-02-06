@@ -37,6 +37,8 @@ This is sort of like the pseudocode:
         apply the dyad f
         square the result
 
+Don’t worry about this too much, for now – just know that this is what Jelly programs’ structure is like.
+
 ## Chains
 
 How does Jelly evaluate a chain? As explained before, there are three cases to consider: whether this chain was called *niladically*, *monadically*, or *dyadically*.

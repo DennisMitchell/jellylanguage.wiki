@@ -1,0 +1,129 @@
+# Jelly tutorial
+
+## Tacit programming
+
+Jelly is a tacit programming language. This means you define links (functions) by composing existing links into a **chain**, without explicitly talking about the arguments involved. Which way the arguments “flow” through this composition is defined by the pattern the links are arranged in. An example of this will be given soon, but first we’ll need to introduce some concepts.
+
+The **arity** of a link is a very crucial concept. All of the **atoms** – the built-ins, like `+` and `½` – have fixed arities. Links are sorted into three categories, depending on their arity:
+
+> * **Nilads** take no arguments (arity 0); other than some I/O and stateful commands, they mostly represent constant values. For example, the literal `3` is a nilad.
+
+> * **Monads** take one argument (arity 1). (There’s no connection to *functional programming* monads here.) For example, `½` (square root) is a monad.
+
+> * **Dyads** take two arguments (arity 2): a left and a right argument. For example, `+` is a dyad.
+
+> (Using adjectives, we say that a link is *niladic*, *monadic*, or *dyadic*.)
+
+So what’s the arity of the links we define when writing a program? By default, they are *variadic* – that is, it’s up to the *caller* to specify how many arguments to use, and in the case of the **main link**, it depends on how many arguments the program is passed.
+
+As an example, `+½` is a chain of `+` (addition) and `½` (square root). As the respective arities of the elements of this chain are 2 and 1, we call it a **2,1-chain**. The interpreter has specific rules for breaking down chains, based on their arities: those rules dictate that, given an input `n`, this new link computes `n + sqrt(n)`. (You can read `+½` as *“... plus its square root.”*)
+
+Jelly programming, then, is essentially the art of learning these rules well, and composing clever chains that get the job done, *tacitly*.
+
+## Program structure
+
+Each line in a Jelly program is a *link definition*. Links are basically functions. The bottom line represents “`main`”: it's the link that gets evaluated using the arguments passed on the command line.
+
+All links but the last one, then, are function definitions: you can refer to them using [actors](https://github.com/DennisMitchell/jelly/blob/b322a9169bddc32cc4c6e18d6a293324619912dc/jelly.py#L853). For example, `ç` is *“the link above this one, as a binary operator (dyad)”*. Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments:
+
+    +
+    ç²
+
+This is sort of like the pseudocode:
+
+    define f:
+        the built-in link +
+    define main:
+        apply the dyad f
+        square the result
+
+## Chains
+
+(This is sort of a follow-up to [**Tacit programming**](http://codegolf.stackexchange.com/a/70997/3852).)
+
+How does Jelly evaluate a chain? As explained before, there are three cases to consider: whether this chain was called *niladically*, *monadically*, or *dyadically*.
+
+----
+
+### 1. Niladic chains
+
+These are the easiest of the bunch. To evaluate a niladic chain that *starts* with a nilad, like `α f g h`, evaluate the monadic chain `f g h` at that nilad `α`. (Caveats: if the whole chain is empty, 0 is returned instead. If `α` *isn’t* a nilad, replace use `α=0` instead.)
+
+For example, `4½` is just `½` evaluated at `4`, which is `2`.
+
+----
+
+### 2. Monadic chains
+Monadic chains are broken down from left to right, until there are no links left to consider. Also, we’re passed some argument `ω` here. There are two questions to answer:
+
+#### What’s the starting value for this left-to-right evaluation?
+
+* If our chain starts with a nilad `α`, and is followed by zero or more monads (like `½`), dyad-nilad pairs (like `+2`), and nilad-dyad pairs (like `4*`): we start by evaluating `α`, and then consider the rest of the chain.
+
+* Otherwise, we start from the argument passed to this chain, `ω`, and consider the entire chain.
+
+#### How do we walk down the chain?
+
+Let’s call `V` the current value – initially, it’s the value described above, but it gets update as we go through the chain – and denote
+
+* nilads using digits,
+* monads using lowercase letters,
+* dyads using operator symbols `+`, `×`, `÷`.
+
+Then the following patterns are matched against, from top to bottom:
+
+                                     ┌───────────┬─────────┐
+                                     │ old chain │ new V   │
+                                     ╞═══════════╪═════════╡
+                                     │ + × 1 ... │ (V+ω)×1 │ *
+                                     │ + f ...   │ V+f(ω)  │
+                                     │ + 1 ...   │ V+1     │
+                                     │ 1 + ...   │ 1+V     │
+                                     │ + ...     │ V+ω     │
+                                     │ f ...     │ f(V)    │
+                                     └───────────┴─────────┘
+          (* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)
+
+
+> Let’s try this out on the chain `+²×`.
+
+> * `+` isn’t a nilad, so we start out at `V = ω`.
+* Then, we chop off `+²`, matching the second pattern, and get `V = ω+ω²`.
+* Then, we chop off `×`, matching the fifth pattern, and get `V = (ω+ω²)×ω`.
+* The chain is now empty, so `(ω+ω²)×ω` is our final result.
+
+----
+
+### 3. Dyadic chains
+
+These are basically like monadic chains, but this time, there are two arguments, `λ` (left) and `ρ` (right).
+
+#### What’s the starting value?
+
+* If the chain starts with three dyads like `+ × %`, we start at `λ+ρ`, and consider the chain `× % ...` next.
+
+* Otherwise, we start from `λ`, and consider the entire chain.
+
+#### How do we walk down the chain?
+
+This time, the patterns are
+
+                                     ┌───────────┬─────────┐
+                                     │ old chain │ new V   │
+                                     ╞═══════════╪═════════╡
+                                     │ + × 1 ... │ (V+ρ)×1 │ *
+                                     │ + × ...   │ V+(λ×ρ) │
+                                     │ + 1 ...   │ V+1     │
+                                     │ 1 + ...   │ 1+V     │
+                                     │ + ...     │ V+ρ     │
+                                     │ f ...     │ f(V)    │
+                                     └───────────┴─────────┘
+          (* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)
+
+
+> Let’s try this out on the chain `+×÷½`.
+
+> * The chain starts with three dyads, so we start at `V = λ+ρ`, and throw away the `+`.
+> * Then, we chop off `×÷`, matching the second pattern, and get `V = (λ+ρ)×(λ÷ρ)`.
+> * Then, we chop off `½`, matching the sixth pattern, and get `V = sqrt((λ+ρ)×(λ÷ρ))`.
+> * The chain is now empty, so we’re done.

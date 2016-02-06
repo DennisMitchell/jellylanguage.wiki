@@ -72,8 +72,8 @@ Let’s call `v` the current value – initially, it’s the value described abo
 
 Then the following patterns are matched against, from top to bottom:
 
-| old chain | new `v` |
-|---|---|
+| Chain pattern | New `v` value |
+|---:|:---:|
 | `+ × 1 ...` | `(v+ω)×1`* |
 | `+ F ...` | `v+F(ω)` |
 | `+ 1 ...` | `v+1` |
@@ -106,8 +106,8 @@ These are basically like monadic chains, but this time, there are two arguments,
 
 This time, the patterns are
 
-| old chain | new `v` |
-|---|---|
+| Chain pattern | New `v` value |
+|---:|:---:|
 | `+ × 1 ...` | `(v+ρ)×1`* |
 | `+ × ...` | `v+(λ×ρ)` |
 | `+ 1 ...` | `v+1` |

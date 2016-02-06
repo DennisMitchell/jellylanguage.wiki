@@ -127,3 +127,25 @@ This time, the patterns are
 > * Then, we chop off `×÷`, matching the second pattern, and get `V = (λ+ρ)×(λ÷ρ)`.
 > * Then, we chop off `½`, matching the sixth pattern, and get `V = sqrt((λ+ρ)×(λ÷ρ))`.
 > * The chain is now empty, so we’re done.
+
+## Multi-chain links
+
+Remember when I wrote that you [define a link by making a chain of other links?](http://codegolf.stackexchange.com/a/70997/3852) I wasn’t telling the whole truth: in reality, it’s a two-layer process. A link is a *chain of chains*, and by default, the outer chain simply has unit length.
+
+Consider this program:
+
+    C+H
+
+That’s *complement plus half*. It takes an input value `n` and calculates `(1-n)+(n/2)`. Not too exciting, I know. But the structure is really like this:
+
+<img align="center" alt="Structure of C+H" src="http://i.stack.imgur.com/r8LSq.png" />
+
+The link we wrote is, itself, actually a chain containing a single chain.
+
+Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `+×` would work: by the [chaining rules](http://codegolf.stackexchange.com/a/71001/3852), it calculates `λ+(λ×ρ)`, which looks a lot like what we need. However, simply replacing `+` by `+×` in our program won’t do: `C+×H` is a 1,2,2,1-chain – *complement, then add (the argument), then multiply by half* – computing `((1-n)+n)×(n/2)`.
+
+We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains `C`, `+×`, and `H`. **Multi-chain links** let us do just that! To construct them, we use the **chain separators** `øµð`: in the image above, they would introduce a new blue rectangle, of arity 0, 1 and 2, respectively. In our case, we can group the chains the way we want by writing `Cð+×µH`:
+
+<img align="center" alt="Structure of Cð+×µ" src="http://i.stack.imgur.com/GWGS5.png" />
+
+There’s no way to nest these things even further. You’ll have to define multiple links, instead.

@@ -170,7 +170,7 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 | Symbol|Pattern|Result |
 |:---:|---|---|
 | `¤`|A nilad followed by one or more other links.|The matched list, as a **niladic** chain. |
-| `$`|At least two links, forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **monadic** chain. |
-| `¥`|At least two links, forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **dyadic** chain. |
+| `$`|At least two links, *not* forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **monadic** chain. |
+| `¥`|At least two links, *not* forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **dyadic** chain. |
 
 (WIP)

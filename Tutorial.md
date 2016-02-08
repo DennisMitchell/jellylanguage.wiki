@@ -24,7 +24,7 @@ Jelly programming, then, is essentially the art of learning these rules well, an
 
 Each line in a Jelly program is a *link definition*. Links are basically functions. The bottom line represents “`main`”: it's the link that gets evaluated using the arguments passed on the command line.
 
-All links but the last one, then, are function definitions: you can refer to them using [actors](https://github.com/DennisMitchell/jelly/blob/b322a9169bddc32cc4c6e18d6a293324619912dc/jelly.py#L853). For example, `ç` is *“the link above this one, as a binary operator (dyad)”*. Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments:
+All links but the last one, then, are function definitions: you can refer to them using quicks, which we’ll elaborate on later. For example, `ç` is *“the link above this one, as a binary operator (dyad)”*. Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments:
 
     +
     ç²
@@ -142,6 +142,35 @@ Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `
 
 We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains `C`, `+×`, and `H`. **Multi-chain links** let us do just that! To construct them, we use the **chain separators** `øµð`: in the image above, they would introduce a new blue rectangle, of arity 0, 1 and 2, respectively. In our case, we can group the chains the way we want by writing `Cð+×µH`:
 
-<img align="center" alt="Structure of Cð+×µ" src="http://i.stack.imgur.com/GWGS5.png" />
+<img align="center" alt="Structure of Cð+×µH" src="http://i.stack.imgur.com/GWGS5.png" />
 
 There’s no way to nest these things even further. You’ll have to define multiple links, instead.
+
+## Quicks
+
+Jelly link definitions are composed, at the lowest level, of tokens, and the Jelly parser pushes them to a list of chains when parsing your program. Certain tokens, however, have a very special meaning: they’re commands to the parser itself, either pushing a special value to the current chain, or operating on the links most recently pushed to the chain being parsed – somewhat like *parse-time postfix operators*.
+
+### Referring to links
+
+As mentioned earlier, `ç` is a (zero-argument) quick; it refers to the previous link definition as a dyad. It’s part of a whole family of quicks that refers to links:
+
+|Symbol|Definition|
+|:---:|---|
+|`ß`|The current link.|
+|`¢`|The previous link (wrapping from the top link to the main link), as a nilad.|
+|`Ç`|The previous link, as a monad.|
+|`ç`|The previous link, as a dyad.|
+|`Ñ`|The next link (wrapping from the main link back to the top link), as a monad.|
+|`ñ`|The next link, as a dyad.|
+
+### Making compound links
+
+Another family of quicks is `¤$¥`. These three look *backwards* through the list of recent links, and slices a sublist off as soon as it matches a certain pattern; then, it replaces that list with a single compound link. This table summarizes their behavior:
+
+| Symbol|Pattern|Result |
+|:---:|---|---|
+| `¤`|A nilad followed by one or more other links.|The matched list, as a **niladic** chain. |
+| `$`|At least two links, forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **monadic** chain. |
+| `¥`|At least two links, forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **dyadic** chain. |
+
+(WIP)

@@ -183,3 +183,6 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 | `¥`|At least two links, *not* forming an LCC.|The matched list, as a **dyadic** chain. |
 
 These serve more or less the same purpose as `øµð`, but they work “locally”: they operate on the links immediately before it, instead of splitting up the entire link definition. They’re often useful if you just need to combine two atoms into something that acts like a single atom in a jiffy. In fact, we could’ve written our `Cð+×µH` example one byte shorter: `C+×¥H` achieves the same thing, with `¥` wrapping `+×`, and the resulting compound (`+×¥`) functioning as a single dyad.
+
+### The register
+Jelly has a register! Yes, just the one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register; its current value can be retrieved using the built-in nilad `®`.

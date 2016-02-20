@@ -58,7 +58,7 @@ Monadic chains are broken down from left to right, until there are no links left
 
 #### What’s the starting value for this left-to-right evaluation?
 
-* If our chain starts with a nilad `α`, and is followed by zero or more monads (like `H`), dyad-nilad pairs (like `+2`), and nilad-dyad pairs (like `4*`): we start by evaluating `α`, and then consider the rest of the chain.
+* If our chain starts with a nilad `α`, and is followed by zero or more monads (like `H`), dyad–nilad pairs (like `+2`), and nilad–dyad pairs (like `4*`): we start by evaluating `α`, and then consider the rest of the chain.
 
 * Otherwise, we start from the argument passed to this chain, `ω`, and consider the entire chain.
 
@@ -81,7 +81,7 @@ Then the following patterns are matched against, from top to bottom:
 | `+ ...` | `v+ω` |
 | `F ...` | `F(v)` |
 
-<sup>(* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)</sup>
+<sup>(* Only if `...` consists of monads, dyad–nilad pairs, and nilad–dyad pairs.)</sup>
 
 > Let’s try this out on the chain `+²×`.
 
@@ -92,6 +92,13 @@ Then the following patterns are matched against, from top to bottom:
 
 ----
 
+#### Leading constant chains
+A little aside: you might be wondering about that weird condition on the tail of the chain we ran into. We specified that for certain chain-parsing patterns to match, a certain part of the chain had to consist of a nilad, followed by a list of monads and dyad–nilad/nilad–dyad pairs. In other words, the arities of the chain segment had to match the regex `^0(1|02|20)*`. Such a chain is a *leading constant chain* (LCC): it starts with a nilad that can't possibly be part of a dyad–nilad pair, and, therefore, must imply a new constant value. For example: `5` is a LCC, but `5+` isn’t.
+
+They will come up in a few more places, so keep them in mind. Moving on!
+
+----
+
 ### 3. Dyadic chains
 
 These are basically like monadic chains, but this time, there are two arguments, `λ` (left) and `ρ` (right).
@@ -99,6 +106,8 @@ These are basically like monadic chains, but this time, there are two arguments,
 #### What’s the starting value?
 
 * If the chain starts with three dyads like `+ × ÷`, we start at `v = λ+ρ`, and consider the chain `× ÷ ...` next.
+
+* Otherwise, if the chain starts with 
 
 * Otherwise, we start from `v = λ`, and consider the entire chain.
 
@@ -115,7 +124,7 @@ This time, the patterns are
 | `+ ...` | `v+ρ` |
 | `F ...` | `F(v)` |
 
-<sup>(* Only if `...` consists of monads, dyad-nilad pairs, and nilad-dyad pairs.)</sup>
+<sup>(* Only if `1 ...` is a LCC; i.e., `1` is a constant.)</sup>
 
 > Let’s try this out on the chain `+×÷H`.
 
@@ -138,7 +147,7 @@ That’s *complement plus half*. It takes an input value `n` and calculates `(1-
 
 The link we wrote is, itself, actually a chain containing a single chain.
 
-Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `+×` would work: by the [chaining rules](#how-do-we-walk-down-the-chain-1), it calculates `λ+(λ×ρ)`, which looks a lot like what we need. However, simply replacing `+` by `+×` in our program won’t do: `C+×H` is a 1,2,2,1-chain – *complement, then add (the argument), then multiply by half* – computing `((1-n)+n)×(n/2)`.
+Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `+×` would work: by the [chaining rules](#how-do-we-walk-down-the-chain-1), it calculates `λ+(λ×ρ)`, which looks a lot like what we need. However, simply replacing `+` by `+×` in our program won’t do: `C+×H` is a 1,2,2,1-chain – *complement, then add (the argument), then multiply by its half* – computing `((1-n)+n)×(n/2)`.
 
 We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains `C`, `+×`, and `H`. **Multi-chain links** let us do just that! To construct them, we use the **chain separators** `øµð`: in the image above, they would introduce a new blue rectangle, of arity 0, 1 and 2, respectively. In our case, we can group the chains the way we want by writing `Cð+×µH`:
 
@@ -170,7 +179,7 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 | Symbol|Pattern|Result |
 |:---:|---|---|
 | `¤`|A nilad followed by one or more other links.|The matched list, as a **niladic** chain. |
-| `$`|At least two links, *not* forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **monadic** chain. |
-| `¥`|At least two links, *not* forming a list of monads and dyad–nilad/nilad–dyad pairs.|The matched list, as a **dyadic** chain. |
+| `$`|At least two links, *not* forming an LCC.|The matched list, as a **monadic** chain. |
+| `¥`|At least two links, *not* forming an LCC.|The matched list, as a **dyadic** chain. |
 
-(WIP)
+These serve more or less the same purpose as `øµð`, but they work “locally”: they operate on the links immediately before it, instead of splitting up the entire link definition. They’re often useful if you just need to combine two atoms into something that acts like a single atom in a jiffy. In fact, we could’ve written our `Cð+×µH` example one byte shorter: `C+×¥H` achieves the same thing, with `¥` wrapping `+×`, and the resulting compound (`+×¥`) functioning as a single dyad.

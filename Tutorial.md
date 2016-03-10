@@ -185,4 +185,13 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 These serve more or less the same purpose as `øµð`, but they work “locally”: they operate on the links immediately before it, instead of splitting up the entire link definition. They’re often useful if you just need to combine two atoms into something that acts like a single atom in a jiffy. In fact, we could’ve written our `Cð+×µH` example one byte shorter: `C+×¥H` achieves the same thing, with `¥` wrapping `+×`, and the resulting compound (`+×¥`) functioning as a single dyad.
 
 ### The register
-Jelly has a register! Yes, just the one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register; its current value can be retrieved using the built-in nilad `®`.
+Jelly has a register! Yes, just the one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register. Its current value can be retrieved using the built-in nilad `®`.
+
+### Updates
+By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4]`, and `4R²` squares each element in that range. You can modify a link to operate on just one index, or a list of indices, using the quick `¦`. It pops an index (list), and then a link, and pushes back one that works only where you want it to: `²1¦` squares the first element of its argument.
+
+### Repeating links
+To apply a link multiple times, you can use `¡`. For example, `H8¡` is the link “halve eight times”. `ÆẠȷ¡` computes the [Dottie number](http://mathworld.wolfram.com/DottieNumber.html).
+
+`Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
+

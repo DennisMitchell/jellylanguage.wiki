@@ -5,6 +5,6 @@ Jelly is a [tacit](https://en.wikipedia.org/wiki/Tacit_programming), [code golf]
 ### Index
 
 * [[Atoms]]
-* [[Code page]
+* [[Code page]]
 * [[Quicks]]
 * [[Tutorial]]

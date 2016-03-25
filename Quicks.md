@@ -5,25 +5,25 @@ From the Tutorial:
 
 For now this is just a list of quicks, an explanation will be added later.
 
-| Symbol |
-|:---:|
-| `©` |
-| `ß` |
-| `¢` |
-| `Ç` |
-| `ç` |
-| `Ñ` |
-| `ñ` |
+| Symbol | Description |
+|:---:|:---:|
+| `©` | Copy link result to register (`®` atom to retrieve) |
+| `ß` | This link |
+| `¢` | Last link as a nilad |
+| `Ç` | Last link as a monad |
+| `ç` | Last link as a dyad |
+| `Ñ` | Next link as a monad |
+| `ñ` | Next link as a dyad |
 | `¦` |
 | `¡` |
 | `¿` |
 | `/` |
 | `\` |
-| `¤` |
-| `$` |
-| `¥` |
+| `¤` | Nilad followed by links as a nilad |
+| `$` | Last two links (if not part of an LCC) as a monad |
+| `¥` | Last two links (if not part of an LCC) as a dyad |
 | `#` |
-| `?` |
+| `?` | If last link produced a truthy output, thirdtolast link, else secondtolast link |
 | `⁺` |
 | `Ð¡` |
 | `Ð¿` |

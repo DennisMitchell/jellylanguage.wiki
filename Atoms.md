@@ -122,6 +122,7 @@ Symbol|Arity|Function|Note
 `’`|1|Decrement; compute **z - 1**.
 `ØP`|0|Pi
 `Øe`|0|Euler's number
+`Øp`|0|Phi; golden ratio
 `Æ½`|1|Compute the integer square root of **z**.
 `ÆA`|1|Arccosine.
 `ÆC`|1|Count the primes less or equal to **z**.

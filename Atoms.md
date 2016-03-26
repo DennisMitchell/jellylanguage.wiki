@@ -79,7 +79,9 @@ Symbol|Arity|Function|Note
 `Ḅ`|1|Convert from binary to integer.
 `Ḍ`|1|Convert from decimal to integer.
 `Ḥ`|1|Double; compute **2z**.
+`Ị`|1|Insignificant; return `abs(z) <= 1`.
 `Ṃ`|1|Minimum.
+`Ṇ`|1|Logical NOT.|Flat.
 `Ọ`|1|Chr; cast to character.
 `Ṣ`|1|Sort the list **z**.
 `Ṭ`|1|Return a Boolean array with **1**'s at the indices in **z**.

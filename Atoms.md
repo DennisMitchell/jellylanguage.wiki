@@ -24,7 +24,9 @@ Symbol|Arity|Function|Note
 `B`|1|Convert from integer to binary.
 `C`|1|Complement; compute **1 - z**.
 `D`|1|Convert from integer to decimal.
+`E`|1|Check if all elements of **z** are equal.
 `F`|1|Flatten list.
+`G`|1|Attempt to format **z** as a grid.
 `H`|1|Halve; compute **z ÷ 2**.
 `I`|1|Increments; compute the deltas of consecutive elements of **z**.
 `L`|1|Length.

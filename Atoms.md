@@ -155,13 +155,14 @@ Symbol|Arity|Function|Note
 `æ«`|2|Bit shift; compute **x × 2<sup>y</sup>**.
 `æ»`|2|Bit shift; compute **x × 2<sup>-y</sup>**.|Returns an integer.
 `Œ!`|1|All permutations of **z**.|May contain duplicates.
-`ŒD`|1|Diagonals of a matrix.
+`ŒD`|1|Diagonals of a matrix.|Starts with the main diagonal.
 `Œl`|1|Lower case.
 `Œs`|1|Swap case.
 `Œt`|1|Title case.
 `Œu`|1|Upper case.
 `ŒP`|1|Powerset of **z**.|May contain duplicates.
 `Œp`|1|Cartesian product of **z**'s items.
+`ŒD`|1|Reconstruct matrix from its diagonals.
 `ŒḊ`|1|Depth.
 `ŒṘ`|1|Python's string representation.
 `œ&`|2|Multiset intersection.

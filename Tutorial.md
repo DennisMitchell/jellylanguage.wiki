@@ -107,7 +107,7 @@ These are basically like monadic chains, but this time, there are two arguments,
 
 * If the chain starts with three dyads like `+ × ÷`, we start at `v = λ+ρ`, and consider the chain `× ÷ ...` next.
 
-* Otherwise, if the chain starts with 
+* Otherwise, if the chain is an LCC starting with a constant `κ`, we start from `v = κ`, and consider the rest of the chain.
 
 * Otherwise, we start from `v = λ`, and consider the entire chain.
 

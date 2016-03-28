@@ -180,4 +180,6 @@ Symbol|Arity|Function|Note
 `œr`|2|Trim all elements of **y** from the right side of **x**.
 `œs`|2|Split **x** into **y** chunks of similar lengths **y**.
 `œ|`|2|Multiset union.
+`œṣ`|2|Split **x** around sublists equal to **y**.
 `œċ`|2|Combinations with replacement.
+`œṡ`|2|Split **y** at all truthy indices of **x**.

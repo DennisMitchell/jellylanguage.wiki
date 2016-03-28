@@ -4,7 +4,7 @@
 
 Jelly is a tacit programming language. This means you define links (functions) by composing existing links into a **chain**, without explicitly talking about the arguments involved. Which way the arguments “flow” through this composition is defined by the pattern the links are arranged in. An example of this will be given soon, but first we’ll need to introduce some concepts.
 
-The **arity** of a link is a very crucial concept. All of the **atoms** – the built-ins, like `+` and `½` – have fixed arities. Links are sorted into three categories, depending on their arity:
+The **arity** of a link is a *very crucial* concept. All of the **atoms** – the built-ins, like `+` and `½` – have fixed arities. Links are sorted into three categories, depending on their arity:
 
 > * **Nilads** take no arguments (arity 0); other than some I/O and stateful commands, they mostly represent constant values. For example, the literal `3` is a nilad.
 
@@ -16,7 +16,7 @@ The **arity** of a link is a very crucial concept. All of the **atoms** – the 
 
 So what’s the arity of the links we define when writing a program? By default, they are *variadic* – that is, it’s up to the *caller* to specify how many arguments to use, and in the case of the **main link**, it depends on how many arguments the program is passed.
 
-As an example, `+H` is a chain of `+` (addition) and `H` (halve). As the respective arities of the elements of this chain are 2 and 1, we call it a **2,1-chain**. The interpreter has specific rules for breaking down chains, based on their arities: those rules dictate that, given an input `n`, this new link computes `n + n/2`. (You can read `+H` as *“... plus itself, halved.”*)
+As an example, `+H` is a chain of `+` (addition) and `H` (halve). As the respective arities of the elements of this chain are 2 and 1, we call it a **2,1-chain**. The interpreter has specific rules for breaking down chains, based on their arities: those rules dictate that, given a single argument `n`, this new link computes `n + n/2`. (You can read `+H` as *“... plus itself, halved.”*). If two arguments were passed to the program instead, the link would be a dyadic chain, and it would compute `(a + b) / 2`.
 
 Jelly programming, then, is essentially the art of learning these rules well, and composing clever chains that get the job done, *tacitly*.
 
@@ -24,7 +24,7 @@ Jelly programming, then, is essentially the art of learning these rules well, an
 
 Each line in a Jelly program is a *link definition*. Links are basically functions. The bottom line represents “`main`”: it's the link that gets evaluated using the arguments passed on the command line.
 
-All links but the last one, then, are function definitions: you can refer to them using quicks, which we’ll elaborate on later. For example, `ç` is *“the link above this one, as a binary operator (dyad)”*. Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments:
+All links but the last one, then, are function definitions: you can refer to them using quicks, which we’ll elaborate on later. For example, `ç` is *“the link above this one, as a binary operator (dyad)”* (“above” really means “the line above”). Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments (here, we have several arguments, so our main link is a dyadic chain):
 
     +
     ç²
@@ -194,4 +194,3 @@ By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4
 To apply a link multiple times, you can use `¡`. For example, `H8¡` is the link “halve eight times”. `ÆẠȷ¡` computes the [Dottie number](http://mathworld.wolfram.com/DottieNumber.html).
 
 `Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
-

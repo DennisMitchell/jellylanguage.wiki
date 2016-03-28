@@ -55,6 +55,7 @@ Symbol|Arity|Function|Note
 `j`|2|Join list **x** with separator **y**.
 `l`|2|Logarithm with base **y**.
 `m`|2|Modular; return every **y** th element of **x**.
+`ṁ`|2|Mold; reshape the content of **x** like the content of **y**.
 `o`|2|Logical OR.|Vectorizes with depth 0.
 `p`|2|Cartesian product.
 `r`|2|Inclusive range.|Descending if **x > y**.
@@ -107,6 +108,7 @@ Symbol|Arity|Function|Note
 `ḷ`|2|Left argument; return **x**.
 `ṛ`|2|Right argument; return **y**.
 `ṣ`|2|Split list **x** at occurrences of **y**.
+`ṭ`|2|Tack; append **x** to **y**.
 `ȧ`|2|Logical AND.|Flat.
 `ċ`|2|Count the occurrences of **y** in **x**.
 `ḟ`|2|Filter; remove the elements from **x** that are in **y**.
@@ -176,5 +178,6 @@ Symbol|Arity|Function|Note
 `œc`|2|Combinations without replacement.
 `œl`|2|Trim all elements of **y** from the left side of **x**.
 `œr`|2|Trim all elements of **y** from the right side of **x**.
+`œs`|2|Split **x** into **y** chunks of similar lengths **y**.
 `œ|`|2|Multiset union.
 `œċ`|2|Combinations with replacement.

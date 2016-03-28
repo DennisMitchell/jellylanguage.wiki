@@ -16,7 +16,7 @@ The **arity** of a link is a *very crucial* concept. All of the **atoms** – th
 
 So what’s the arity of the links we define when writing a program? By default, they are *variadic* – that is, it’s up to the *caller* to specify how many arguments to use, and in the case of the **main link**, it depends on how many arguments the program is passed.
 
-As an example, `+H` is a chain of `+` (addition) and `H` (halve). As the respective arities of the elements of this chain are 2 and 1, we call it a **2,1-chain**. The interpreter has specific rules for breaking down chains, based on their arities: those rules dictate that, given a single argument `n`, this new link computes `n + n/2`. (You can read `+H` as *“... plus itself, halved.”*). If two arguments were passed to the program instead, the link would be a dyadic chain, and it would compute `(a + b) / 2`.
+As an example, `+H` is a chain of `+` (addition) and `H` (halve). As the respective arities of the elements of this chain are 2 and 1, we call it a **2,1-chain**. The interpreter has specific rules for breaking down chains, based on their arities: those rules dictate that, given a single argument `n`, this new link computes `n + n/2`. (You can read `+H` as *“... plus itself, halved.”*). If two arguments were passed to the program instead, the link would be a dyadic chain, and it would compute `(a + b) / 2` (where a is the first argument, and b the second).
 
 Jelly programming, then, is essentially the art of learning these rules well, and composing clever chains that get the job done, *tacitly*.
 

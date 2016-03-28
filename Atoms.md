@@ -182,4 +182,5 @@ Symbol|Arity|Function|Note
 `œ|`|2|Multiset union.
 `œṣ`|2|Split **x** around sublists equal to **y**.
 `œċ`|2|Combinations with replacement.
-`œṡ`|2|Split **y** at all truthy indices of **x**.
+`œṗ`|2|Partition **y** at all truthy indices of **x**.
+`œṡ`|2|Split **x** at the first occurrence of **y**.

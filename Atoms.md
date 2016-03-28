@@ -93,6 +93,7 @@ Symbol|Arity|Function|Note
 `Ḋ`|1|Dequeue; return `z[1:]`.
 `Ė`|1|Enumerate.
 `Ḟ`|1|Floor; round **z** down to the nearest integer.|Real part for complex **z**.
+`Ġ`|1|Group the indices of **z** by their corresponding values.
 `Ḣ`|1|Head; pop and return the first element of **z**.|Modifies **z**.
 `İ`|1|Inverse; compute **1 ÷ z**.
 `Ṁ`|1|Maximum.

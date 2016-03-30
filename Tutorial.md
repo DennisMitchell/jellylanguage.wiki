@@ -194,3 +194,10 @@ By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4
 To apply a link multiple times, you can use `¡`. For example, `H8¡` is the link “halve eight times”. `ÆẠȷ¡` computes the [Dottie number](http://mathworld.wolfram.com/DottieNumber.html).
 
 `Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
+
+### Reducing
+A [reduce](https://en.wikipedia.org/wiki/Fold_\(higher-order_function\)) accumulates some value out of an input list by applying some dyad to all of the values in it, from left to right. The quick `/` pops a dyad, and pushes a monad that reduces over lists with the popped dyad. That is, if `ç` is some dyad, then `ç/` is a monad, and `1,2,3,4,5 ç/` is the same as `1ç2ç3ç4ç5`.
+
+For example, `»` is a dyad that returns the largest of its two arguments, and `»/` is a monad that returns the largest element of an input list.
+
+(TODO: explain `\` and `1/` and `1\`, too.)

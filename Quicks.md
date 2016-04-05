@@ -24,7 +24,8 @@ For now this is just a list of quicks, an explanation will be added later.
 | `¥` | Last two links (if not part of an LCC) as a dyad |
 | `#` |
 | `?` | If last link produced a truthy output, thirdtolast link, else secondtolast link |
-| `⁺` |
+| `⁺` | Duplicates the previous link
+| `@` | Swaps the operands for the previous link
 | `Ð¡` |
 | `Ð¿` |
 | `Ðf` |

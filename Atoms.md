@@ -84,7 +84,7 @@ Symbol|Arity|Function|Note
 `Ṃ`|1|Minimum.
 `Ṇ`|1|Logical NOT.|Flat.
 `Ọ`|1|Chr; cast to character.
-`Ṛ`|1|Reverse array|Flat
+`Ṛ`|1|Reverse array|Flat.
 `Ṣ`|1|Sort the list **z**.
 `Ṭ`|1|Return a Boolean array with **1**'s at the indices in **z**.
 `Ụ`|1|Grade the list **z** up, i.e., sort its indices by their values.

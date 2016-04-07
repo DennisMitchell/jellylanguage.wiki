@@ -129,6 +129,8 @@ Symbol|Arity|Function|Note
 `ØP`|0|Pi
 `Øe`|0|Euler's number
 `Øp`|0|Phi; golden ratio
+`Øq`|0|Qwerty keyboard, array of strings (one per keyboard line).
+`ØW`|0|A list containing the alphabet uppercased, the alphabet lowercased, digits (0-9), and an underscore.
 `Æ½`|1|Compute the integer square root of **z**.
 `ÆA`|1|Arccosine.
 `ÆC`|1|Count the primes less or equal to **z**.
@@ -185,4 +187,5 @@ Symbol|Arity|Function|Note
 `œṣ`|2|Split **x** around sublists equal to **y**.
 `œċ`|2|Combinations with replacement.
 `œṗ`|2|Partition **y** at all truthy indices of **x**.
+`œp`|2|Partition **y** at all truthy indices of **x**, without keeping the borders.
 `œṡ`|2|Split **x** at the first occurrence of **y**.

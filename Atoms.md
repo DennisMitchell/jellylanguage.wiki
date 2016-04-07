@@ -126,11 +126,20 @@ Symbol|Arity|Function|Note
 `»`|2|Maximum of **x** and **y**.
 `‘`|1|Increment; compute **z + 1**.
 `’`|1|Decrement; compute **z - 1**.
+`ØA`|0|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
+`ØB`|0|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'.
+`ØD`|0|Digits; yield `'0123456789'`.
+`ØH`|0|Hexadecimal digits; yield `'0123456789ABCDEF'`.
 `ØP`|0|Pi
+`ØQ`|0|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
+`ØV`|0|Yield `ṘV'`.
+`ØW`|0|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
+`Øa`|0|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
+`Øb`|0|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
 `Øe`|0|Euler's number
-`Øp`|0|Phi; golden ratio
-`Øq`|0|Qwerty keyboard, array of strings (one per keyboard line).
-`ØW`|0|A list containing the alphabet uppercased, the alphabet lowercased, digits (0-9), and an underscore.
+`Øp`|0|Phi (golden ratio)
+`Øq`|0|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.
+`Øv`|0|Yield `Ṙv'`.
 `Æ½`|1|Compute the integer square root of **z**.
 `ÆA`|1|Arccosine.
 `ÆC`|1|Count the primes less or equal to **z**.

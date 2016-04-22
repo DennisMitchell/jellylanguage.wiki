@@ -69,11 +69,14 @@ Symbol|Arity|Function|Note
 `°`|1|Convert **z** from degrees to radians.
 `¹`|1|Identity; return **z**.
 `²`|1|Square.
-`³`|0|Return third command line argument (first input) or 256.
-`⁴`|0|Return fourth command line argument (second input) or 16.
-`⁵`|0|Return fifth command line argument (third input) or 10.
-`⁶`|0|Return sixth command line argument (fourth input) or ' '.
-`⁷`|0|Return seventh command line argument (fifth input) or '\n'.
+`³`|0|Return the third command line argument (first input) or 256.
+`⁴`|0|Return the fourth command line argument (second input) or 16.
+`⁵`|0|Return the fifth command line argument (third input) or 10.
+`⁶`|0|Return the sixth command line argument (fourth input) or `' '`.
+`⁷`|0|Return the seventh command line argument (fifth input) or `'\n'`.
+`⁸`|0|Return the link's left argument or `[]`.
+`⁹`|0|Return the link's right argument or `256`.
+`⁼`|2|Equals.|Flat.
 `Ɠ`|0|Read and evaluate a single line from STDIN.
 `ƈ`|0|Read a single character from STDIN.
 `ɠ`|0|Read a single line from STDIN.
@@ -161,11 +164,14 @@ Symbol|Arity|Function|Note
 `ÆẸ`|1|Inverse of `ÆE`.
 `ÆṢ`|1|Arcsine.
 `ÆṬ`|1|Arctangent.
+`ÆḊ`|1|Determinant, extended to non-square matrices.
 `ÆṪ`|1|Totient function.
 `Ær`|1|Construct the polynomial with roots **z**.|Returns list of coefficients.
 `Æ°`|1|Convert **z** from radians to degrees.
 `Æ²`|1|Test if **z** is a square.|Returns **1** or **0**.
+`æ×`|2|Matrix multiplication.
 `æ%`|2|Symmetric modulus; map **x** in the interval **(-y, y]**.
+`æ*`|2|Matrix power.
 `æA`|2|Arctangent with two arguments, i.e., `atan2()`.
 `æl`|2|Lowest common multiple.
 `ær`|2|Round **x** to the nearest multiple of **10<sup>-y</sup>**.

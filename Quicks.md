@@ -5,31 +5,40 @@ From the Tutorial:
 
 For now this is just a list of quicks, an explanation will be added later.
 
-| Symbol | Description |
-|:---:|:---:|
-| `©` | Copy link result to register (`®` atom to retrieve) |
-| `ß` | This link |
-| `¢` | Last link as a nilad |
-| `Ç` | Last link as a monad |
-| `ç` | Last link as a dyad |
-| `Ñ` | Next link as a monad |
-| `ñ` | Next link as a dyad |
-| `¦` |
-| `¡` |
-| `¿` |
-| `/` |
-| `\` |
-| `¤` | Nilad followed by links as a nilad |
+| Symbol | Description | Syntax
+|--------|-------------|-------
+| `©` | Copy link result to register (`®` atom to retrieve). | `<link>©`
+| `ß` | This link, with the same arity. | `ß`
+| `¢` | Last link as a nilad. | `¢`
+| `Ç` | Last link as a monad. | `Ç`
+| `ç` | Last link as a dyad. | `ç`
+| `Ñ` | Next link as a monad. | `Ñ`
+| `ñ` | Next link as a dyad. | `ñ`
+| `£` | Link at index n as a nilad. | `<index>£`
+| `Ŀ` | Link at index n as a monad. | `<index>Ŀ`
+| `ŀ` | Link at index n as a dyad. | `<index>ḷ`
+| `¦` | Apply link to items at specific indices. | `<link><indices>¦`
+| `¡` | Repeat n times. | `<link><repetitions>¡`
+| `¿` | While loop. | `<body><condition>¿`
+| `/` | Reduce or n-wise reduce. | `<dyad>/` or `<dyad><nilad>/`
+| `\` | Cumulative reduce or n-wise overlapping reduce. | `<dyad>/` or `<dyad><nilad>/`
+| `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
 | `¥` | Last two links (if not part of an LCC) as a dyad |
-| `#` |
-| `?` | If last link produced a truthy output, thirdtolast link, else secondtolast link |
-| `⁺` | Duplicates the previous link
-| `@` | Swaps the operands for the previous link
-| `Ð¡` |
-| `Ð¿` |
-| `Ðf` |
-| `Ðḟ` |
-| `ÐL` |
-| `ÐĿ` |
-| `ÐḶ` |
+| `#` | Find first n matches. | `<condition><amount>#`
+| `?` | Ternary if. | `<if-clause><else-clause><condition>?`
+| `⁺` | Duplicates the previous link.
+| `@` | Swaps operands. | `<dyad>@`
+| `"` | Vectorize/zipwith. | `<dyad>"`
+| `'` | For monads, flat. For dyad, spawn. | `<monad/dyad>'`
+| `{` | Turn a monad into a dyad. Uses the left argument. | `<monad>{`
+| `}` | Turn a monad into a dyad. Uses the right argument. | `<monad>}`
+| `€` | Each. Map a link over its left argument. | `<monad/dyad>€`
+| `Ð€` | Each. Map a link over its right argument. | `<dyad>Ð€`
+| `Ð¡` | Like `¡`. Collects all intermediate results.
+| `Ð¿` | Like `¿`. Collects all intermediate results.
+| `Ðf` | Filter. Keep all items that satisfy a condition. | `<condition>Ðf`
+| `Ðḟ` | Filter. Discard all items that satisfy a condition. | `<condition>Ðḟ`
+| `ÐL` | Loop. Repeat until the results are no longer unique. | `<link>ÐL`
+| `ÐĿ` | Like `ÐL`. Collects all intermediate results.
+| `ÐḶ` | Like `ÐL`. Collects all results in the loop.

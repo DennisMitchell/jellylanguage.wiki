@@ -43,8 +43,8 @@ For now this is just a list of quicks, an explanation will be added later.
 | `@` | Swaps operands. | `<dyad>@`
 | `"` | Vectorize/zipwith. | `<dyad>"`
 | `'` | For monads, flat. For dyad, spawn. | `<monad/dyad>'`
-| `“` | Start/end a string (not needed at the end of the file, can include newlines). | `“<string>“`
-| `”` | Quote the next character. | `”<character>`
+| `“` | Start a string (string can include newlines). | `“<string>”`
+| `”` | Quote the next character, or end a string (not needed at the end of the file). | `“<string>”`, `”<character>`
 | `{` | Turn a monad into a dyad. Uses the left argument. | `<monad>{`
 | `}` | Turn a monad into a dyad. Uses the right argument. | `<monad>}`
 | `€` | Each. Map a link over its left argument. | `<monad/dyad>€`

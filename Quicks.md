@@ -3,6 +3,15 @@
 From the Tutorial:
 > Jelly link definitions are composed, at the lowest level, of tokens, and the Jelly parser pushes them to a list of chains when parsing your program. Certain tokens, however, have a very special meaning: they’re commands to the parser itself, either pushing a special value to the current chain, or operating on the links most recently pushed to the chain being parsed – somewhat like _parse-time postfix operators_.
 
+For easy copying:
+
+- Link references: `ß¢ÇçÑñ£Ŀŀ¦`
+- Control flow: `¡¿?#ÐLÐĿÐḶÐ¡Ð¿`
+- Link modifiers: `/\@⁺"'{}`
+- Mapping & filtering: `€Ð€ÐfÐḟ`
+- String manipulation: `“”`
+- Chain separators: `¤$¥øµð`
+
 For now this is just a list of quicks, an explanation will be added later.
 
 | Symbol | Description | Syntax

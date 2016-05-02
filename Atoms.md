@@ -28,7 +28,7 @@ Symbol|Arity|Function|Note
 `F`|1|Flatten list.
 `G`|1|Attempt to format **z** as a grid.
 `H`|1|Halve; compute **z ÷ 2**.
-`I`|1|Increments; compute the deltas of consecutive elements of **z**.
+`I`|1|Increments; compute the differences of consecutive elements of **z**.
 `L`|1|Length.
 `M`|1|Return all indices of **z** that correspond to maximal elements.|Indices are 1-based.
 `N`|1|Negative; compute **-z**.
@@ -51,11 +51,11 @@ Symbol|Arity|Function|Note
 `d`|2|Divmod.
 `e`|2|Exists; return `x in y`.|Returns **1** or **0**.
 `f`|2|Filter; remove the elements from **x** that are not in **y**.
-`g`|2|Greatest common divisor.
+`g`|2|Greatest common divisor (GCD, HCF).
 `i`|2|Find the index of **y** in **x**.|Indices are 1-based.
 `j`|2|Join list **x** with separator **y**.
 `l`|2|Logarithm with base **y**.
-`m`|2|Modular; return every **y** th element of **x**.
+`m`|2|Modular; return every **y** th element of **x**. If **y** is zero, return **x+x[::-1]** (shorthand for `;U$`).
 `ṁ`|2|Mold; reshape the content of **x** like the content of **y**.
 `o`|2|Logical OR.|Vectorizes with depth 0.
 `p`|2|Cartesian product.
@@ -70,7 +70,7 @@ Symbol|Arity|Function|Note
 `°`|1|Convert **z** from degrees to radians.
 `¹`|1|Identity; return **z**.
 `²`|1|Square.
-`³`|0|Return the third command line argument (first input) or 256.
+`³`|0|Return the third command line argument (first input) or 100.
 `⁴`|0|Return the fourth command line argument (second input) or 16.
 `⁵`|0|Return the fifth command line argument (third input) or 10.
 `⁶`|0|Return the sixth command line argument (fourth input) or `' '`.
@@ -96,7 +96,7 @@ Symbol|Arity|Function|Note
 `Ḃ`|1|Bit; return `z % 2`.
 `Ċ`|1|Ceil; round **z** up to the nearest integer.|Imag. part for complex **z**.
 `Ḋ`|1|Dequeue; return `z[1:]`.
-`Ė`|1|Enumerate.
+`Ė`|1|Enumerate; return `[ [1,y[1]] , [2,y[2]], ... ]`.
 `Ḟ`|1|Floor; round **z** down to the nearest integer.|Real part for complex **z**.
 `Ġ`|1|Group the indices of **z** by their corresponding values.
 `Ḣ`|1|Head; pop and return the first element of **z**.|Modifies **z**.
@@ -107,6 +107,7 @@ Symbol|Arity|Function|Note
 `Ṗ`|1|Pop; return `z[:-1]`.
 `Ṡ`|1|Sign of **z**.|Conjugate for complex **z**.
 `Ṫ`|1|Tail; pop and return the last element of **z**.|Modifies **z**.
+`Ẋ`|1|Shuffle; return a random permutation of **z**.
 `ạ`|2|Absolute difference.
 `ḅ`|2|Convert from base **y** to integer.
 `ḍ`|2|Check **y** for divisibility by **x**.|Return **1** or **0**.
@@ -116,6 +117,7 @@ Symbol|Arity|Function|Note
 `ṣ`|2|Split list **x** at occurrences of **y**.
 `ṭ`|2|Tack; append **x** to **y**.
 `ȧ`|2|Logical AND.|Flat.
+`ḃ`|2|Convert from integer to bijective base **y**.
 `ċ`|2|Count the occurrences of **y** in **x**.
 `ḟ`|2|Filter; remove the elements from **x** that are in **y**.
 `ḣ`|2|Head; return `x[:y]`.
@@ -171,10 +173,10 @@ Symbol|Arity|Function|Note
 `Æ°`|1|Convert **z** from radians to degrees.
 `Æ²`|1|Test if **z** is a square.|Returns **1** or **0**.
 `æ×`|2|Matrix multiplication.
-`æ%`|2|Symmetric modulus; map **x** in the interval **(-y, y]**.
+`æ%`|2|Symmetric modulus; map **x** in the interval **(-y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
 `æ*`|2|Matrix power.
 `æA`|2|Arctangent with two arguments, i.e., `atan2()`.
-`æl`|2|Lowest common multiple.
+`æl`|2|Lowest common multiple (LCM).
 `ær`|2|Round **x** to the nearest multiple of **10<sup>-y</sup>**.
 `æp`|2|Precision; round **x** to **y** significant figures.
 `æċ`|2|Ceil **x** to the nearest power of **y**.
@@ -189,9 +191,12 @@ Symbol|Arity|Function|Note
 `Œu`|1|Upper case.
 `ŒP`|1|Powerset of **z**.|May contain duplicates.
 `Œp`|1|Cartesian product of **z**'s items.
-`ŒD`|1|Reconstruct matrix from its diagonals.
+`ŒṖ`|1|Partition of **z** (**z** must be a list).
+`ŒḌ`|1|Reconstruct matrix from its diagonals.
 `ŒḊ`|1|Depth.
+`ŒR`|1|List from -abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|1|Python's string representation.
+`ŒT`|1|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.
 `œ&`|2|Multiset intersection.
 `œ-`|2|Multiset difference.
 `œ^`|2|Multiset symmetric difference.
@@ -200,6 +205,7 @@ Symbol|Arity|Function|Note
 `œr`|2|Trim all elements of **y** from the right side of **x**.
 `œs`|2|Split **x** into **y** chunks of similar lengths **y**.
 `œ|`|2|Multiset union.
+`œS`|2|After sleeping for **y** seconds, return **x**.
 `œṣ`|2|Split **x** around sublists equal to **y**.
 `œċ`|2|Combinations with replacement.
 `œṗ`|2|Partition **y** at all truthy indices of **x**.

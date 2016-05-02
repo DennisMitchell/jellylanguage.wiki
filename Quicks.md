@@ -25,6 +25,9 @@ For now this is just a list of quicks, an explanation will be added later.
 | `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
 | `¥` | Last two links (if not part of an LCC) as a dyad |
+| `ø` | End the current chain, start a new niladic chain |
+| `µ` | End the current chain, start a new monadic chain |
+| `ð` | End the current chain, start a new dyadic chain |
 | `#` | Find first n matches. | `<condition><amount>#`
 | `?` | Ternary if. | `<if-clause><else-clause><condition>?`
 | `⁺` | Duplicates the previous link.

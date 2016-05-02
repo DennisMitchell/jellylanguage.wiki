@@ -41,6 +41,7 @@ Symbol|Arity|Function|Note
 `U`|1|Upend; reverse an array.
 `V`|1|Eval **z** as Jelly code, with no arguments.
 `W`|1|Wrap; return `[z]`.
+`X`|1|Random; choose a random item from **z** if **z** is a list, or from 1 to **z** inclusive if **z** is a positive integer. If **z** = 0, return **z**. Error if **z** is negative or a decimal.
 `Z`|1|Zip; push the array of all columns of **z**.
 `^`|2|Bitwise XOR.
 `_`|2|Subtraction.

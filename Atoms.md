@@ -133,7 +133,7 @@ Symbol|Arity|Function|Note
 `‘`|1|Increment; compute **z + 1**.
 `’`|1|Decrement; compute **z - 1**.
 `ØA`|0|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
-`ØB`|0|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'.
+`ØB`|0|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
 `ØD`|0|Digits; yield `'0123456789'`.
 `ØH`|0|Hexadecimal digits; yield `'0123456789ABCDEF'`.
 `ØP`|0|Pi

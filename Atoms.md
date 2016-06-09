@@ -64,6 +64,7 @@ Symbol|Arity|Function|Note
 `t`|2|Trim all elements of **y** from both sides of **x**.
 `v`|1|Eval **x** as Jelly code, with argument **y**.
 `x`|2|Times; repeat the elements of **x** **y** times.
+`y`|2|Translate the elements of **y** according to the mapping in **x**.
 `z`|2|Zip; transpose **x** with filler **y**.
 `|`|2|Bitwise OR.
 ` ~ `|1|Bitwise NOT.

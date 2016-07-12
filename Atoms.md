@@ -112,7 +112,7 @@ Symbol|Arity|Function|Note
 `ạ`|2|Absolute difference.
 `ḅ`|2|Convert from base **y** to integer.
 `ḍ`|2|Check **y** for divisibility by **x**.|Return **1** or **0**.
-`ị`|2|Return the element of **x** at index **y**.|Indices are 1-based.
+`ị`|2|Return the element of **y** at index **x**.|Indices are 1-based.
 `ḷ`|2|Left argument; return **x**.
 `ṛ`|2|Right argument; return **y**.
 `ṣ`|2|Split list **x** at occurrences of **y**.

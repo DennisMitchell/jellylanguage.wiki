@@ -29,6 +29,7 @@ Symbol|Arity|Function|Note
 `G`|1|Attempt to format **z** as a grid.
 `H`|1|Halve; compute **z ÷ 2**.
 `I`|1|Increments; compute the differences of consecutive elements of **z**.
+`J`|1|Returns the sorted list of all indices of **z**.
 `L`|1|Length.
 `M`|1|Return all indices of **z** that correspond to maximal elements.|Indices are 1-based.
 `N`|1|Negative; compute **-z**.

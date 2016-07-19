@@ -32,9 +32,11 @@ For now this is just a list of quicks, an explanation will be added later.
 | `@` | Swaps operands. | `<dyad>@`
 | `"` | Vectorize/zipwith. | `<dyad>"`
 | `'` | For monads, flat. For dyad, spawn. | `<monad/dyad>'`
+| `þ` | Outer product/table. | `<dyad>þ`
 | `{` | Turn a monad into a dyad. Uses the left argument. | `<monad>{`
 | `}` | Turn a monad into a dyad. Uses the right argument. | `<monad>}`
 | `€` | Each. Map a link over its left argument. | `<monad/dyad>€`
+| `Þ` | Sort by some key function. | `<monad>Þ`
 | `Ð€` | Each. Map a link over its right argument. | `<dyad>Ð€`
 | `Ð¡` | Like `¡`. Collects all intermediate results.
 | `Ð¿` | Like `¿`. Collects all intermediate results.

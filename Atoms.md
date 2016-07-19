@@ -144,14 +144,14 @@ Symbol|Arity|Function|Note
 `ØH`|0|Hexadecimal digits; yield `'0123456789ABCDEF'`.
 `ØP`|0|Pi
 `ØQ`|0|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
-`ØV`|0|Yield `ṘV'`.
+`ØV`|0|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
 `ØW`|0|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
 `Øa`|0|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|0|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
 `Øe`|0|Euler's number
 `Øp`|0|Phi (golden ratio)
 `Øq`|0|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.
-`Øv`|0|Yield `Ṙv'`.
+`Øv`|0|Yield `'Ṙv'`.
 `Æ½`|1|Compute the integer square root of **z**.
 `ÆA`|1|Arccosine.
 `ÆC`|1|Count the primes less or equal to **z**.

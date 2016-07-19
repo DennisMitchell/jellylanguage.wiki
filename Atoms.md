@@ -22,7 +22,7 @@ Symbol|Arity|Function|Note
 `>`|2|Greater than.|Returns **1** or **0**.
 `A`|1|Absolute value.
 `B`|1|Convert from integer to binary.
-`C`|1|Complement; compute **1 - z**.
+`C`|1|Complement; compute **1 &minus; z**.
 `D`|1|Convert from integer to decimal.
 `E`|1|Check if all elements of **z** are equal.
 `F`|1|Flatten list.
@@ -32,7 +32,7 @@ Symbol|Arity|Function|Note
 `J`|1|Returns **[1 … len(z)]**.
 `L`|1|Length.
 `M`|1|Return all indices of **z** that correspond to maximal elements.|Indices are 1-based.
-`N`|1|Negative; compute **-z**.
+`N`|1|Negative; compute **&minus;z**.
 `O`|1|Ord; cast to number.
 `P`|1|Product of a list.
 `Q`|1|Return the unique elements of **z**, sorted by first appearance.
@@ -137,7 +137,7 @@ Symbol|Arity|Function|Note
 `«`|2|Minimum of **x** and **y**.
 `»`|2|Maximum of **x** and **y**.
 `‘`|1|Increment; compute **z + 1**.
-`’`|1|Decrement; compute **z - 1**.
+`’`|1|Decrement; compute **z &minus; 1**.
 `ØA`|0|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
 `ØB`|0|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
 `ØD`|0|Digits; yield `'0123456789'`.
@@ -180,16 +180,16 @@ Symbol|Arity|Function|Note
 `Æ²`|1|Test if **z** is a square.|Returns **1** or **0**.
 `æ.`|2|Dot product of two vectors (real/complex).
 `æ×`|2|Matrix multiplication.
-`æ%`|2|Symmetric modulus; map **x** in the interval **(-y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
+`æ%`|2|Symmetric modulus; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
 `æ*`|2|Matrix power.
 `æA`|2|Arctangent with two arguments, i.e., `atan2()`.
 `æl`|2|Lowest common multiple (LCM).
-`ær`|2|Round **x** to the nearest multiple of **10<sup>-y</sup>**.
+`ær`|2|Round **x** to the nearest multiple of **10<sup>&minus;y</sup>**.
 `æp`|2|Precision; round **x** to **y** significant figures.
 `æċ`|2|Ceil **x** to the nearest power of **y**.
 `æḟ`|2|Floor **x** to the nearest power of **y**.
 `æ«`|2|Bit shift; compute **x × 2<sup>y</sup>**.
-`æ»`|2|Bit shift; compute **x × 2<sup>-y</sup>**.|Returns an integer.
+`æ»`|2|Bit shift; compute **x × 2<sup>&minus;y</sup>**.|Returns an integer.
 `Œ!`|1|All permutations of **z**.|May contain duplicates.
 `ŒD`|1|Diagonals of a matrix.|Starts with the main diagonal.
 `Œl`|1|Lower case.
@@ -201,7 +201,7 @@ Symbol|Arity|Function|Note
 `ŒṖ`|1|Partition of **z** (**z** must be a list).
 `ŒḌ`|1|Reconstruct matrix from its diagonals.
 `ŒḊ`|1|Depth.
-`ŒR`|1|List from -abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
+`ŒR`|1|List from &minus;abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|1|Python's string representation.
 `ŒT`|1|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.
 `œ&`|2|Multiset intersection.

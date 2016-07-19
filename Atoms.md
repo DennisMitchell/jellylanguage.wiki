@@ -29,7 +29,7 @@ Symbol|Arity|Function|Note
 `G`|1|Attempt to format **z** as a grid.
 `H`|1|Halve; compute **z ÷ 2**.
 `I`|1|Increments; compute the differences of consecutive elements of **z**.
-`J`|1|Returns the sorted list of all indices of **z**.
+`J`|1|Returns **[1 … len(z)]**.
 `L`|1|Length.
 `M`|1|Return all indices of **z** that correspond to maximal elements.|Indices are 1-based.
 `N`|1|Negative; compute **-z**.
@@ -53,17 +53,17 @@ Symbol|Arity|Function|Note
 `e`|2|Exists; return `x in y`.|Returns **1** or **0**.
 `f`|2|Filter; remove the elements from **x** that are not in **y**.
 `g`|2|Greatest common divisor (GCD, HCF).
-`i`|2|Find the index of **y** in **x**.|Indices are 1-based.
+`i`|2|Find the first index of element **y** in list **x**, or **0**.|Indices are 1-based.
 `j`|2|Join list **x** with separator **y**.
 `l`|2|Logarithm with base **y**.
 `m`|2|Modular; return every **y** th element of **x**. If **y** is zero, return **x+x[::-1]** (shorthand for `;U$`).
-`ṁ`|2|Mold; reshape the content of **x** like the content of **y**.
 `o`|2|Logical OR.|Vectorizes with depth 0.
 `p`|2|Cartesian product.
 `r`|2|Inclusive range.|Descending if **x > y**.
 `s`|2|Split **x** into slices of length **y**.
 `t`|2|Trim all elements of **y** from both sides of **x**.
 `v`|1|Eval **x** as Jelly code, with argument **y**.
+`w`|2|Find the first index of sublist **y** within list **x**, or **0**.|Indices are 1-based.
 `x`|2|Times; repeat the elements of **x** **y** times.
 `y`|2|Translate the elements of **y** according to the mapping in **x**.
 `z`|2|Zip; transpose **x** with filler **y**.
@@ -87,6 +87,7 @@ Symbol|Arity|Function|Note
 `Ḍ`|1|Convert from decimal to integer.
 `Ḥ`|1|Double; compute **2z**.
 `Ị`|1|Insignificant; return `abs(z) <= 1`.
+`Ḷ`|1|Lowered range; return **[0 … z&minus;1]**
 `Ṃ`|1|Minimum.
 `Ṇ`|1|Logical NOT.|Flat.
 `Ọ`|1|Chr; cast to character.
@@ -109,6 +110,7 @@ Symbol|Arity|Function|Note
 `Ṗ`|1|Pop; return `z[:-1]`.
 `Ṡ`|1|Sign of **z**.|Conjugate for complex **z**.
 `Ṫ`|1|Tail; pop and return the last element of **z**.|Modifies **z**.
+`Ẇ`|1|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|1|Shuffle; return a random permutation of **z**.
 `ạ`|2|Absolute difference.
 `ḅ`|2|Convert from base **y** to integer.
@@ -123,12 +125,14 @@ Symbol|Arity|Function|Note
 `ċ`|2|Count the occurrences of **y** in **x**.
 `ḟ`|2|Filter; remove the elements from **x** that are in **y**.
 `ḣ`|2|Head; return `x[:y]`.
+`ṁ`|2|Mold; reshape the content of **x** like the content of **y**.
 `ȯ`|2|Logical OR.|Flat.
 `ṗ`|2|Cartesian power.
 `ṙ`|2|Rotate **x** **y** units to the left.
 `ṡ`|2|Return all (overlapping) slices of length **y** of **x**.
 `ṫ`|2|Tail; return `x[y - 1:]`.
 `ẋ`|2|Repeat list **x** **y** times.
+`ẇ`|2|Sublist exists; return **1** if **x** is a contiguous sublist of **y**, else **0**.
 `ż`|2|Zip; interleave **x** and **y**.
 `«`|2|Minimum of **x** and **y**.
 `»`|2|Maximum of **x** and **y**.
@@ -174,6 +178,7 @@ Symbol|Arity|Function|Note
 `Ær`|1|Construct the polynomial with roots **z**.|Returns list of coefficients.
 `Æ°`|1|Convert **z** from radians to degrees.
 `Æ²`|1|Test if **z** is a square.|Returns **1** or **0**.
+`æ.`|2|Dot product of two vectors (real/complex).
 `æ×`|2|Matrix multiplication.
 `æ%`|2|Symmetric modulus; map **x** in the interval **(-y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
 `æ*`|2|Matrix power.

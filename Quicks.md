@@ -22,7 +22,6 @@ For now this is just a list of quicks, an explanation will be added later.
 | `¿` | While loop. | `<body><condition>¿`
 | `/` | Reduce or n-wise reduce. | `<dyad>/` or `<dyad><nilad>/`
 | `\` | Cumulative reduce or n-wise overlapping reduce. | `<dyad>/` or `<dyad><nilad>/`
-| `§` | Sort-by. | `<monad>§`
 | `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
 | `¥` | Last two links (if not part of an LCC) as a dyad |

@@ -26,7 +26,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
 | `¥` | Last two links (if not part of an LCC) as a dyad |
-| `#` | Find first n matches. | `<condition><amount>#`
+| `#` | [`nfind`](https://github.com/DennisMitchell/jelly/blob/dd231009e232e231b851bc360912d91e100b4515/jelly.py#L349): Count up, collecting first n matches. | `<condition><amount>#`
 | `?` | Ternary if. | `<if-clause><else-clause><condition>?`
 | `⁺` | Duplicates the previous link.
 | `@` | Swaps operands. | `<dyad>@`

@@ -29,6 +29,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `?` | Ternary if. | `<if-clause><else-clause><condition>?`
 | `⁺` | Duplicates the previous link.
 | `@` | Swaps operands. | `<dyad>@`
+| `` ` `` | Make a monad from a dyad by repeating the argument. | `` <dyad>` ``
 | `"` | Vectorize/zipwith. | `<dyad>"`
 | `'` | For monads, flat. For dyad, spawn. | `<monad/dyad>'`
 | `þ` | Outer product/table. | `<dyad>þ`

@@ -196,7 +196,12 @@ Symbol|Arity|Function|Note
 `æ»`|2|Bit shift; compute **x × 2<sup>&minus;y</sup>**.|Returns an integer.
 `Œ!`|1|All permutations of **z**.|May contain duplicates.
 `ŒD`|1|Diagonals of a matrix.|Starts with the main diagonal.
+`Œc`|1|Unordered pairs (`œc2`).
+`Œċ`|1|Unordered pairs with replacement (`œċ2`).
 `Œl`|1|Lower case.
+`Œg`|1|Group runs of equal elements.
+`Œr`|1|Run-length encode.|`“aab”Œr` is `[['a', 2], ['b', 1]]`.
+`Œṙ`|1|Run-length decode.|Right inverse of `Œr`.
 `Œs`|1|Swap case.
 `Œt`|1|Title case.
 `Œu`|1|Upper case.

@@ -18,7 +18,7 @@ Symbol|Arity|Function|Note
 `:`|2|Integer division.
 `;`|2|Concatenate.
 `<`|2|Less than.|Returns **1** or **0**.
-`=`|2|Equals.|Returns **1** or **0**.
+`=`|2|Equals.|Returns **1** or **0**. Vectorizes.
 `>`|2|Greater than.|Returns **1** or **0**.
 `A`|1|Absolute value.
 `B`|1|Convert from integer to binary.
@@ -57,6 +57,7 @@ Symbol|Arity|Function|Note
 `j`|2|Join list **x** with separator **y**.
 `l`|2|Logarithm with base **y**.
 `m`|2|Modular; return every **y** th element of **x**. If **y** is zero, return **x+x[::-1]** (shorthand for `;U$`).
+`n`|2|Not equals.|Returns **1** or **0**. Vectorizes.
 `o`|2|Logical OR.|Vectorizes with depth 0.
 `p`|2|Cartesian product.
 `r`|2|Inclusive range.|Descending if **x > y**.
@@ -80,9 +81,11 @@ Symbol|Arity|Function|Note
 `⁸`|0|Return the link's left argument or `[]`.
 `⁹`|0|Return the link's right argument or `256`.
 `⁼`|2|Equals.|Flat.
+`⁻`|2|Not equals.|Flat.|
 `Ɠ`|0|Read and evaluate a single line from STDIN.
 `ƈ`|0|Read a single character from STDIN.
 `ɠ`|0|Read a single line from STDIN.
+`Ạ`|1|All; return **0** if **z** contains a falsey value, else **1**.
 `Ḅ`|1|Convert from binary to integer.
 `Ḍ`|1|Convert from decimal to integer.
 `Ḥ`|1|Double; compute **2z**.
@@ -96,6 +99,7 @@ Symbol|Arity|Function|Note
 `Ṭ`|1|Return a Boolean array with **1**'s at the indices in **z**.
 `Ụ`|1|Grade the list **z** up, i.e., sort its indices by their values.
 `Ṿ`|1|Uneval; right inverse of `V`.
+`Ȧ`|1|Any and all; return **0** if **z** is empty or contains a falsey value, else **1**.
 `Ḃ`|1|Bit; return `z % 2`.
 `Ċ`|1|Ceil; round **z** up to the nearest integer.|Imag. part for complex **z**.
 `Ḋ`|1|Dequeue; return `z[1:]`.

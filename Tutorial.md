@@ -55,7 +55,7 @@ Number literals take on various forms in Jelly. Here's an annotated EBNF-ish sum
               | [real],    "ı", [real];            (Real, default 0) + 1j * (real, default 1).
 
     real    ::= decimal                            Simple decimal literals.
-              | [decimal], "ȷ", [decimal];         (Decimal, default 1) + 10 ^ (decimal, default 3).
+              | [decimal], "ȷ", [decimal];         (Decimal, default 1) * 10 ^ (decimal, default 3).
 
     decimal ::= "0"                                Zero.
               | ["-"], [digits], ".", [digits]     (Integer, default 0) with fractional part (default "5").

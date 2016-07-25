@@ -39,6 +39,49 @@ This is sort of like the pseudocode:
 
 Don’t worry about this too much, for now – just know that this is what Jelly programs’ structure is like.
 
+## Syntax
+
+We need to describe, of course, what characters can be used in a chain definition, and what they will mean. Jelly uses its own 256-byte [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page). Most of the characters in it are allocated for built-in atoms, but some of them have special semantics.
+
+### Literals
+
+Jelly values are either numbers (`complex`/`float`/`int`), lists, or characters; this section explains how to construct constant values (**literals**) of those types in your code. Literals are always niladic (in the sense described earlier.)
+
+### Number literals
+
+Number literals take on various forms in Jelly. Here's an annotated EBNF-ish summary:
+
+    number  ::= real                               Simple real literals.
+              | [real],    "ı", [real];            (Real, default 0) + 1j * (real, default 1).
+
+    real    ::= decimal                            Simple decimal literals.
+              | [decimal], "ȷ", [decimal];         (Decimal, default 1) + 10 ^ (decimal, default 3).
+
+    decimal ::= "0"                                Zero.
+              | ["-"], [digits], ".", [digits]     (Integer, default 0) with fractional part (default "5").
+              | ["-"], digits                      Integer.
+              | "-";                               Minus one.
+
+    digits  ::= (? one or more digit 0-9 ?);
+
+### String literals
+
+A character literal consists of `”`, followed by any character in the code page.
+
+A **string** is a list of characters in Jelly. A string literal consists of `“`, followed by a non-zero amount of non-`«»‘’”` characters, followed by a **terminator** character in `«»‘’”`. The terminators are interpreted as follows:
+
+* `”` terminates a regular string, or a list of strings. The portion of the literal between the delimiters is split over `“`. This yields a list of lists of characters. If there is only one list on the outer level (i.e. no extra `“`s), the result is flattened into a single string; otherwise, a list of strings is returned.
+
+* `»` terminates a dictionary-compressed string. Jelly’s text codec is pretty complex. Take a look at [this script](http://codegolf.stackexchange.com/a/70932/3852), which compresses strings, and Jelly’s [`sss`](https://github.com/DennisMitchell/jelly/blob/8275dcf3f96fc42df505169712a408958a66b17c/jelly.py#L695), which decompresses them.
+
+* All remaining terminators are currently unassigned.
+
+### List terminators
+
+A comma-separated list of literals forms a list literal. For example, `”a,”b` and `“ab”` are identical. Square brackets (`[]`) may be used to form lists of lists, such as `[12,”a],4ȷ`.
+
+(Note that `,` is also the *pair* dyad: `x,y` is the list of two elements `[x, y]`. The programs `3¶1,2,¢` and `1,2,3` print different results — this doesn’t come up often, but it may be surprising. (`¢` is “the previous definition, as a nilad”.))
+
 ## Chains
 
 How does Jelly evaluate a chain? As explained before, there are three cases to consider: whether this chain was called *niladically*, *monadically*, or *dyadically*.
@@ -47,7 +90,7 @@ How does Jelly evaluate a chain? As explained before, there are three cases to c
 
 ### 1. Niladic chains
 
-These are the easiest of the bunch. To evaluate a niladic chain that *starts* with a nilad, like `α f g h`, evaluate the monadic chain `f g h` at that nilad `α`. (Caveats: if the whole chain is empty, 0 is returned instead. If `α` *isn’t* a nilad, replace use `α=0` instead.)
+These are the easiest of the bunch. To evaluate a niladic chain that *starts* with a nilad, like `α F G H`, evaluate the monadic chain `F G H` at that nilad `α`. (Caveats: if the whole chain is empty, 0 is returned instead. If `α` *isn’t* a nilad, evaluate the *entire* chain monadically at `0` instead.)
 
 For example, `4H` is just `H` evaluated at `4`, which is `2`.
 
@@ -64,7 +107,7 @@ Monadic chains are broken down from left to right, until there are no links left
 
 #### How do we walk down the chain?
 
-Let’s call `v` the current value – initially, it’s the value described above, but it gets update as we go through the chain – and denote
+Let’s call `v` the current value – initially, it’s the value described above, but it gets updated as we go through the chain – and denote
 
 * nilads using digits,
 * monads using uppercase letters,
@@ -147,13 +190,19 @@ That’s *complement plus half*. It takes an input value `n` and calculates `(1-
 
 The link we wrote is, itself, actually a chain containing a single chain.
 
-Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `+×` would work: by the [chaining rules](#how-do-we-walk-down-the-chain-1), it calculates `λ+(λ×ρ)`, which looks a lot like what we need. However, simply replacing `+` by `+×` in our program won’t do: `C+×H` is a 1,2,2,1-chain – *complement, then add (the argument), then multiply by its half* – computing `((1-n)+n)×(n/2)`.
+Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `+×` should help: by the [chaining rules](#how-do-we-walk-down-the-chain-1), it calculates `λ+(λ×ρ)`, which looks a lot like what we need. However, simply replacing `+` by `+×` in our program won’t do: `C+×H` is a 1,2,2,1-chain – *complement, then add (the argument), then multiply by its half* – computing `((1-n)+n)×(n/2)`.
 
 We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains `C`, `+×`, and `H`. **Multi-chain links** let us do just that! To construct them, we use the **chain separators** `øµð`: in the image above, they would introduce a new blue rectangle, of arity 0, 1 and 2, respectively. In our case, we can group the chains the way we want by writing `Cð+×µH`:
 
 <img align="center" alt="Structure of Cð+×µH" src="http://i.stack.imgur.com/GWGS5.png" />
 
 There’s no way to nest these things even further. You’ll have to define multiple links, instead.
+
+### Monadic chains of monadic chains
+
+Quite often, your program will be a `µ`-separated list of chain of monadic chains. It’s useful (to the author, at least) to think of such a program as a pipeline that “refocues” or replaces its input argument at every `µ`, and uses this new argument *tacitly* within each sub-chain. To restore the very first input, you can use the built-in nilad `³`.
+
+*TODO: example.*
 
 ## Quicks
 

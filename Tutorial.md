@@ -249,8 +249,10 @@ A [reduce](https://en.wikipedia.org/wiki/Fold_\(higher-order_function\)) accumul
 
 For example, `»` is a dyad that returns the largest of its two arguments, and `»/` is a monad that returns the largest element of an input list.
 
-`\` is similar, but **scans** instead. This means `ç\` returns the result of applying `ç/` to each non-empty prefix of the argument. For example, `4R+\` generates the first five triangular numbers (`[1, 1+2, 1+2+3, 1+2+3+4]`).
+There are some useful variants of this operation:
 
-`ç3/` repeatedly breaks off *chunks of length **max(3, length(argument))*** and applies `ç/` to each of them. For example, `8R×3/` is `[1×2×3, 4×5×6, 7×8] = [6, 120, 56]`. You can replace `3` (the chunk size) with any nilad.
+* `\` is similar, but **scans** instead. This means `ç\` returns the result of applying `ç/` to each non-empty prefix of the argument. For example, `4R+\` generates the first five triangular numbers (`[1, 1+2, 1+2+3, 1+2+3+4]`).
 
-`ç3\` does something similar for all *overlapping infixes of length **3***: `6R×3\` is `[1×2×3, 2×3×4, 3×4×5, 4×5×6] = [6, 24, 60, 120]`. Again, you can replace `3` (the infix size) with any nilad.
+* `ç3/` repeatedly breaks off *chunks of length **max(3, length(argument))*** and applies `ç/` to each of them. For example, `8R×3/` is `[1×2×3, 4×5×6, 7×8] = [6, 120, 56]`. You can replace `3` (the chunk size) with any nilad.
+
+* `ç3\` does something similar for all *overlapping infixes of length **3***: `6R×3\` is `[1×2×3, 2×3×4, 3×4×5, 4×5×6] = [6, 24, 60, 120]`. Again, you can replace `3` (the infix size) with any nilad.

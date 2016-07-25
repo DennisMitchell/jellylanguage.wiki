@@ -1,6 +1,6 @@
 # Jelly tutorial
 
-## Tacit programming
+## 1&emsp;Tacit programming
 
 Jelly is a tacit programming language. This means you define links (functions) by composing existing links into a **chain**, without explicitly talking about the arguments involved. Which way the arguments “flow” through this composition is defined by the pattern the links are arranged in. An example of this will be given soon, but first we’ll need to introduce some concepts.
 
@@ -20,7 +20,7 @@ As an example, `+H` is a chain of `+` (addition) and `H` (halve). As the respect
 
 Jelly programming, then, is essentially the art of learning these rules well, and composing clever chains that get the job done, *tacitly*.
 
-## Program structure
+## 2&emsp;Program structure
 
 Each line in a Jelly program is a *link definition*. Links are basically functions. The bottom line represents “`main`”: it's the link that gets evaluated using the arguments passed on the command line.
 
@@ -39,15 +39,15 @@ This is sort of like the pseudocode:
 
 Don’t worry about this too much, for now – just know that this is what Jelly programs’ structure is like.
 
-## Syntax
+## 3&emsp;Syntax
 
 We need to describe, of course, what characters can be used in a chain definition, and what they will mean. Jelly uses its own 256-byte [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page). Most of the characters in it are allocated for built-in atoms, but some of them have special semantics.
 
-### Literals
+### 3.1&emsp;Literals
 
 Jelly values are either numbers (`complex`/`float`/`int`), lists, or characters; this section explains how to construct constant values (**literals**) of those types in your code. Literals are always niladic (in the sense described earlier.)
 
-### Number literals
+#### 3.1.1&emsp;Number literals
 
 Number literals take on various forms in Jelly. Here's an annotated EBNF-ish summary:
 
@@ -64,7 +64,7 @@ Number literals take on various forms in Jelly. Here's an annotated EBNF-ish sum
 
     digits  ::= (? one or more digit 0-9 ?);
 
-### String literals
+#### 3.1.2&emsp;String literals
 
 A character literal consists of `”`, followed by any character in the code page.
 
@@ -76,19 +76,19 @@ A **string** is a list of characters in Jelly. A string literal consists of `“
 
 * All remaining terminators are currently unassigned.
 
-### List terminators
+#### 3.1.3&emsp;List terminators
 
 A comma-separated list of literals forms a list literal. For example, `”a,”b` and `“ab”` are identical. Square brackets (`[]`) may be used to form lists of lists, such as `[12,”a],4ȷ`.
 
 (Note that `,` is also the *pair* dyad: `x,y` is the list of two elements `[x, y]`. The programs `3¶1,2,¢` and `1,2,3` print different results — this doesn’t come up often, but it may be surprising. (`¢` is “the previous definition, as a nilad”.))
 
-## Chains
+## 4&emsp;Chains
 
 How does Jelly evaluate a chain? As explained before, there are three cases to consider: whether this chain was called *niladically*, *monadically*, or *dyadically*.
 
 ----
 
-### 1. Niladic chains
+### 4.1&emsp;Niladic chains
 
 These are the easiest of the bunch. To evaluate a niladic chain that *starts* with a nilad, like `α F G H`, evaluate the monadic chain `F G H` at that nilad `α`. (Caveats: if the whole chain is empty, 0 is returned instead. If `α` *isn’t* a nilad, evaluate the *entire* chain monadically at `0` instead.)
 
@@ -96,7 +96,7 @@ For example, `4H` is just `H` evaluated at `4`, which is `2`.
 
 ----
 
-### 2. Monadic chains
+### 4.2&emsp;Monadic chains
 Monadic chains are broken down from left to right, until there are no links left to consider. Also, we’re passed some argument `ω` here. There are two questions to answer:
 
 #### What’s the starting value for this left-to-right evaluation?
@@ -142,7 +142,7 @@ They will come up in a few more places, so keep them in mind. Moving on!
 
 ----
 
-### 3. Dyadic chains
+### 4.3&emsp;Dyadic chains
 
 These are basically like monadic chains, but this time, there are two arguments, `λ` (left) and `ρ` (right).
 
@@ -176,7 +176,7 @@ This time, the patterns are
 > * Then, we chop off `H`, matching the sixth pattern, and get `V = (λ+ρ)×(λ÷ρ)÷2`.
 > * The chain is now empty, so we’re done.
 
-## Multi-chain links
+## 5&emsp;Multi-chain links
 
 Remember when I wrote that you define a link by making a chain of other links? I wasn’t telling the whole truth: in reality, it’s a two-layer process. A link is a *chain of chains*, and by default, the outer chain simply has unit length.
 
@@ -198,17 +198,17 @@ We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains
 
 There’s no way to nest these things even further. You’ll have to define multiple links, instead.
 
-### Monadic chains of monadic chains
+### 5.1&emsp;Monadic chains of monadic chains
 
 Quite often, your program will be a `µ`-separated list of chain of monadic chains. It’s useful (to the author, at least) to think of such a program as a pipeline that “refocues” or replaces its input argument at every `µ`, and uses this new argument *tacitly* within each sub-chain. To restore the very first input, you can use the built-in nilad `³`.
 
 *TODO: example.*
 
-## Quicks
+## 6&emsp;Quicks
 
 Jelly link definitions are composed, at the lowest level, of tokens, and the Jelly parser pushes them to a list of chains when parsing your program. Certain tokens, however, have a very special meaning: they’re commands to the parser itself, either pushing a special value to the current chain, or operating on the links most recently pushed to the chain being parsed – somewhat like *parse-time postfix operators*.
 
-### Referring to links
+### 6.1&emsp;Referring to links
 
 As mentioned earlier, `ç` is a (zero-argument) quick; it refers to the previous link definition as a dyad. It’s part of a whole family of quicks that refers to links:
 
@@ -221,7 +221,7 @@ As mentioned earlier, `ç` is a (zero-argument) quick; it refers to the previous
 |`Ñ`|The next link (wrapping from the main link back to the top link), as a monad.|
 |`ñ`|The next link, as a dyad.|
 
-### Making compound links
+### 6.2&emsp;Making compound links
 
 Another family of quicks is `¤$¥`. These three look *backwards* through the list of recent links, and slices a sublist off as soon as it matches a certain pattern; then, it replaces that list with a single compound link. This table summarizes their behavior:
 
@@ -233,20 +233,24 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 
 These serve more or less the same purpose as `øµð`, but they work “locally”: they operate on the links immediately before it, instead of splitting up the entire link definition. They’re often useful if you just need to combine two atoms into something that acts like a single atom in a jiffy. In fact, we could’ve written our `Cð+×µH` example one byte shorter: `C+×¥H` achieves the same thing, with `¥` wrapping `+×`, and the resulting compound (`+×¥`) functioning as a single dyad.
 
-### The register
+### 6.3&emsp;The register
 Jelly has a register! Yes, just the one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register. Its current value can be retrieved using the built-in nilad `®`.
 
-### Updates
+### 6.4&emsp;Updates
 By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4]`, and `4R²` squares each element in that range. You can modify a link to operate on just one index, or a list of indices, using the quick `¦`. It pops an index (list), and then a link, and pushes back one that works only where you want it to: `²1¦` squares the first element of its argument.
 
-### Repeating links
+### 6.5&emsp;Repeating links
 To apply a link multiple times, you can use `¡`. For example, `H8¡` is the link “halve eight times”. `ÆẠȷ¡` computes the [Dottie number](http://mathworld.wolfram.com/DottieNumber.html).
 
 `Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
 
-### Reducing
+### 6.6&emsp;Reducing
 A [reduce](https://en.wikipedia.org/wiki/Fold_\(higher-order_function\)) accumulates some value out of an input list by applying some dyad to all of the values in it, from left to right. The quick `/` pops a dyad, and pushes a monad that reduces over lists with the popped dyad. That is, if `ç` is some dyad, then `ç/` is a monad, and `1,2,3,4,5 ç/` is the same as `1ç2ç3ç4ç5`.
 
 For example, `»` is a dyad that returns the largest of its two arguments, and `»/` is a monad that returns the largest element of an input list.
 
-(TODO: explain `\` and `1/` and `1\`, too.)
+`\` is similar, but **scans** instead. This means `ç\` returns the result of applying `ç/` to each non-empty prefix of the argument. For example, `4R+\` generates the first five triangular numbers (`[1, 1+2, 1+2+3, 1+2+3+4]`).
+
+`ç3/` repeatedly breaks off *chunks of length **max(3, length(argument))*** and applies `ç/` to each of them. For example, `8R×3/` is `[1×2×3, 4×5×6, 7×8] = [6, 120, 56]`. You can replace `3` (the chunk size) with any nilad.
+
+`ç3\` does something similar for all *overlapping infixes of length **3***: `6R×3\` is `[1×2×3, 2×3×4, 3×4×5, 4×5×6] = [6, 24, 60, 120]`. Again, you can replace `3` (the infix size) with any nilad.

@@ -36,7 +36,7 @@ Symbol|Arity|Function|Note
 `O`|1|Ord; cast to number.
 `P`|1|Product of a list.
 `Q`|1|Return the unique elements of **z**, sorted by first appearance.
-`R`|1|Inclusive range.|Starts at `1`.<br>`-1R` gives `[-1, 0, 1]`.
+`R`|1|Inclusive range.|Starts at `1`.
 `S`|1|Sum of a list.
 `T`|1|Return all indices of **z** that correspond to truthy elements.|Indices are 1-based.
 `U`|1|Upend; reverse an array.

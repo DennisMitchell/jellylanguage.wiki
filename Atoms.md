@@ -63,7 +63,7 @@ Symbol|Arity|Function|Note
 `r`|2|Inclusive range.|Descending if **x > y**.
 `s`|2|Split **x** into slices of length **y**.
 `t`|2|Trim all elements of **y** from both sides of **x**.
-`v`|1|Eval **x** as Jelly code, with argument **y**.
+`v`|2|Eval **x** as Jelly code, with argument **y**.
 `w`|2|Find the first index of sublist **y** within list **x**, or **0**.|Indices are 1-based.
 `x`|2|Times; repeat the elements of **x** **y** times.
 `y`|2|Translate the elements of **y** according to the mapping in **x**.

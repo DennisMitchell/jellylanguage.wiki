@@ -179,7 +179,7 @@ Symbol|Arity|Function|Note
 `ÆṬ`|1|Arctangent.
 `ÆḊ`|1|Determinant, extended to non-square matrices.
 `ÆṪ`|1|Totient function.
-`Ær`|1|Construct the polynomial with roots **z**.|Returns list of coefficients.
+`Æṛ`|1|Construct the polynomial with roots **z**.|Returns list of coefficients.
 `Æ°`|1|Convert **z** from radians to degrees.
 `Æ²`|1|Test if **z** is a square.|Returns **1** or **0**.
 `æ.`|2|Dot product of two vectors (real/complex).

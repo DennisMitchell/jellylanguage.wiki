@@ -177,7 +177,7 @@ Symbol|Arity|Function|Note
 `ÆẸ`|1|Inverse of `ÆE`.
 `ÆṢ`|1|Arcsine.
 `ÆṬ`|1|Arctangent.
-`ÆḊ`|1|Determinant, extended to non-square matrices.
+`ÆḊ`|1|Determinant. For non-square **z**, computes **det(zz<sup>T</sup>)<sup>½</sup>**; if **z** is a row vector, this is its norm.
 `ÆṪ`|1|Totient function.
 `Æṛ`|1|Construct the polynomial with roots **z**.|Returns list of coefficients.
 `Æ°`|1|Convert **z** from radians to degrees.

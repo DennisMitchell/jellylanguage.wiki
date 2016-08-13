@@ -76,6 +76,8 @@ A **string** is a list of characters in Jelly. A string literal consists of `“
 
 * All remaining terminators are currently unassigned.
 
+As a special shortcut, a two-character string literal consists of `⁾`, followed by any two characters in the code page. This means you can write e.g.&nbsp;`“[]”` as `⁾[]`.
+
 #### 3.1.3&emsp;List terminators
 
 A comma-separated list of literals forms a list literal. For example, `”a,”b` and `“ab”` are identical. Square brackets (`[]`) may be used to form lists of lists, such as `[12,”a],4ȷ`.

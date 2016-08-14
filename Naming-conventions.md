@@ -18,7 +18,7 @@
 * Double-letter dyads should **start with `æ` or `œ`**.
   * Examples: `æ«` (bit shift left), `œc` (combinations without replacement).
 
-(The `Æ`/`æ` atoms tend have a more “numerical” nature; the `Œ`/`œ` ones are for list operations. `Æ` and `Œ` were chosen to mean “algebraic/arithmetic extensions” and “other extensions”, respectively.)
+(The `Æ`/`æ` atoms tend have a more “numerical” nature; the `Œ`/`œ` ones are for list operations. `Æ`&nbsp;and&nbsp;`Œ` were chosen to mean “algebraic/arithmetic extensions” and “other extensions”, respectively.)
 
 ## Quicks
 * **Non-Latin letters**, or **Latin letters with unusual modifiers** (cedilla, tilde, …) represent quicks. Their case hints at the result’s arity.

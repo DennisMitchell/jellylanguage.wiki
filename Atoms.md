@@ -112,6 +112,7 @@ Symbol|Arity|Function
 `Ṅ`|1|Print **z** and a linefeed. Returns **z**.
 `Ȯ`|1|Print **z**. Returns **z**.
 `Ṗ`|1|Pop; return `z[:-1]`.
+`Ṙ`|1|Print a string representation of **z**, without a linefeed. Returns **z**.
 `Ṡ`|1|Sign of **z**. Conjugate for complex **z**.
 `Ṫ`|1|Tail; pop and return the last element of **z**. Modifies **z**.
 `Ẇ`|1|Sublists; all non-empty contiguous slices of **z**.

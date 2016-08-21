@@ -30,6 +30,7 @@ Symbol|Arity|Function
 `H`|1|Halve; compute **z ÷ 2**.
 `I`|1|Increments; compute the differences of consecutive elements of **z**.
 `J`|1|Returns **[1 … len(z)]**.
+`K`|1|Join **z**, separating by spaces.
 `L`|1|Length.
 `M`|1|Return all indices of **z** that correspond to maximal elements.
 `N`|1|Negative; compute **&minus;z**.
@@ -43,6 +44,7 @@ Symbol|Arity|Function
 `V`|1|Eval **z** as Jelly code, with no arguments.
 `W`|1|Wrap; return `[z]`.
 `X`|1|Random; choose a random item from **z** if **z** is a list, or from 1 to **z** inclusive if **z** is a positive integer. If **z** = 0, return **z**. Error if **z** is negative or a decimal.
+`Y`|1|Join **z**, separating by linefeeds.
 `Z`|1|Zip; push the array of all columns of **z**.
 `^`|2|Bitwise XOR.
 `_`|2|Subtraction.
@@ -90,6 +92,7 @@ Symbol|Arity|Function
 `Ḍ`|1|Convert from decimal to integer.
 `Ḥ`|1|Double; compute **2z**.
 `Ị`|1|Insignificant; return **abs(z) ≤ 1**.
+`Ḳ`|1|Split **z** at spaces.
 `Ḷ`|1|Lowered range; return **[0 … z&minus;1]**.
 `Ṃ`|1|Minimum.
 `Ṇ`|1|Logical NOT. Does not vectorize.
@@ -99,6 +102,7 @@ Symbol|Arity|Function
 `Ṭ`|1|Return a Boolean array with **1**'s at the indices in **z**.
 `Ụ`|1|Grade the list **z** up, i.e., sort its indices by their values.
 `Ṿ`|1|Uneval; right inverse of `V`.
+`Ỵ`|1|Split **z** at linefeeds.
 `Ȧ`|1|Any and all; return **0** if **z** is empty or contains a falsey value, else **1**.
 `Ḃ`|1|Bit; return `z % 2`.
 `Ċ`|1|Ceil; round **z** up to the nearest integer. Imag. part for complex **z**.
@@ -196,6 +200,8 @@ Symbol|Arity|Function
 `æ«`|2|Bit shift; compute **x × 2<sup>y</sup>**.
 `æ»`|2|Bit shift; compute **x × 2<sup>&minus;y</sup>**. Returns an integer.
 `Œ!`|1|All permutations of **z**. May contain duplicates.
+`ŒB`|1|Bounce; yield `z[:-1] + z[::-1]`. Vectorizes at depth 1.
+`ŒḄ`|1|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize.
 `ŒD`|1|Diagonals of a matrix. Starts with the main diagonal.
 `Œc`|1|Unordered pairs (`œc2`).
 `Œċ`|1|Unordered pairs with replacement (`œċ2`).

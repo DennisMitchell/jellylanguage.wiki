@@ -126,6 +126,7 @@ Symbol|Arity|Function
 `ḍ`|2|If **x** divides **y**, then **1**, else **0**.
 `ị`|2|Return the element of **y** at index **x**.
 `ḷ`|2|Left argument; return **x**.
+`ọ`|2|Order, multiplicity, valuation; how many times is **x** divisible by **y**?
 `ṛ`|2|Right argument; return **y**.
 `ṣ`|2|Split list **x** at occurrences of **y**.
 `ṭ`|2|Tack; append **x** to **y**.

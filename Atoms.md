@@ -173,18 +173,25 @@ Symbol|Arity|Function
 `ÆR`|1|Range; generate all primes between **2** and **z**.
 `ÆS`|1|Sine.
 `ÆT`|1|Tangent.
+`Æc`|1|[Carmichael function](https://en.wikipedia.org/wiki/Carmichael_function).
+`Æd`|1|Divisor count.
 `Æe`|1|Exponential function.
 `Æf`|1|Compute the array of primes whose product is **z**.
 `Æl`|1|Natural logarithm.
 `Æn`|1|Next; generate the closest prime strictly greater than **z**.
 `Æp`|1|Previous; generate the closest prime strictly less than **z**.
 `Ær`|1|Find the roots of a polynomial, given a list of coefficients.
+`Æs`|1|Divisor sum.
+`Æv`|1|Count distinct prime factors.
 `ÆẠ`|1|Cosine.
+`ÆḌ`|1|Proper divisors.
 `ÆẸ`|1|Inverse of `ÆE`.
 `ÆṢ`|1|Arcsine.
 `ÆṬ`|1|Arctangent.
 `ÆḊ`|1|Determinant. For non-square **z**, computes **det(zz<sup>T</sup>)<sup>½</sup>**; if **z** is a row vector, this is its norm.
 `ÆṪ`|1|Totient function.
+`Æḍ`|1|Proper divisor count.
+`Æṣ`|1|Proper divisor sum.
 `Æṛ`|1|Construct the polynomial with roots **z**. Returns list of coefficients.
 `Æ°`|1|Convert **z** from radians to degrees.
 `Æ²`|1|If **z** is a square, then **1**, else **0**.
@@ -193,6 +200,7 @@ Symbol|Arity|Function
 `æ%`|2|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
 `æ*`|2|Matrix power.
 `æA`|2|Arctangent with two arguments, i.e., `atan2()`.
+`æi`|2|Modular inverse of **x**, modulo **y**, or if none exists, **0**.
 `æl`|2|Lowest common multiple (LCM).
 `ær`|2|Round **x** to the nearest multiple of **10<sup>&minus;y</sup>**.
 `æp`|2|Precision; round **x** to **y** significant figures.

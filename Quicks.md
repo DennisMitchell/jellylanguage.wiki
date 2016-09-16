@@ -45,3 +45,5 @@ For now this is just a list of quicks, an explanation will be added later.
 | `ÐL` | Loop. Repeat until the results are no longer unique. | `<link>ÐL`
 | `ÐĿ` | Like `ÐL`. Collects all intermediate results.
 | `ÐḶ` | Like `ÐL`. Collects all results in the loop.
+| `ÐṂ` | Keep elements with minimal link value; `[e for e in z if link(e) == min(map(link, z))]`. | `<link>ÐṂ`
+| `ÐṀ` | Keep elements with maximal link value; `[e for e in z if link(e) == max(map(link, z))]`. | `<link>ÐṀ`

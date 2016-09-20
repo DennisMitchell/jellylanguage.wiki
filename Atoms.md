@@ -173,6 +173,7 @@ Symbol|Function
 ------|--------
 `ØA`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
 `ØB`|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
+`ØC`|Consonants; yield `BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz`.
 `ØD`|Digits; yield `'0123456789'`.
 `ØH`|Hexadecimal digits; yield `'0123456789ABCDEF'`.
 `ØP`|Pi
@@ -181,6 +182,7 @@ Symbol|Function
 `ØW`|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
 `Øa`|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
+`Øc`|Vowels; yield `AEIOUaeiou`.
 `Øe`|Euler's number
 `Øp`|Phi (golden ratio)
 `Øq`|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.

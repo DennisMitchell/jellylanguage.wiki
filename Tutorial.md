@@ -64,6 +64,8 @@ Number literals take on various forms in Jelly. Here's an annotated EBNF-ish sum
 
     digits  ::= (? one or more digit 0-9 ?);
 
+See also "code-page index lists" and "base-250 numbers" in the string literals section, below.
+
 #### 3.1.2&emsp;String literals
 
 A character literal consists of `”`, followed by any character in the code page.
@@ -74,7 +76,11 @@ A **string** is a list of characters in Jelly. A string literal consists of `“
 
 * `»` terminates a dictionary-compressed string. Jelly’s text codec is pretty complex. Take a look at [this script](http://codegolf.stackexchange.com/a/70932/3852), which compresses strings, and Jelly’s [`sss`](https://github.com/DennisMitchell/jelly/blob/8275dcf3f96fc42df505169712a408958a66b17c/jelly.py#L695), which decompresses them.
 
-* All remaining terminators are currently unassigned.
+* `‘` terminates a code-page index list. The result is a list of the (0-based) [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page) indices of each character - the last six characters in the code page, `«»‘’“”`, are not valid content, thus the range is [0,249]. As with other strings these may be split using the `“` character (e.g. `“¡2“¢ż‘` evaluates to `[[0, 50], [1, 249]]`).
+
+* `’` terminates a base-250 number. The result is the evaluation of the characters as digits of a base 250 number using the (1-based) [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page) indices without the last six characters - as such `ż` represents 0, `¡` represents 1 and `ẏ` represents 249. As an example `“©ṭBF’` represents the digits [7, 225, 67, 71] which evaluates to `123454321`. Once again `“` may be used to split these into a list.
+
+* `«` is currently unassigned.
 
 As a special shortcut, a two-character string literal consists of `⁾`, followed by any two characters in the code page. This means you can write e.g.&nbsp;`“[]”` as `⁾[]`.
 

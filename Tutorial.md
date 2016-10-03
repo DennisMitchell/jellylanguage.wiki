@@ -78,7 +78,7 @@ A **string** is a list of characters in Jelly. A string literal consists of `“
 
 * `‘` terminates a code-page index list. The result is a list of the (0-based) [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page) indices of each character - the last six characters in the code page, `«»‘’“”`, are not valid content, thus the range is [0,249]. As with other strings these may be split using the `“` character (e.g. `“¡2“¢ż‘` evaluates to `[[0, 50], [1, 249]]`).
 
-* `’` terminates a base-250 number. The result is the evaluation of the characters as digits of a base 250 number using the (1-based) [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page) indices without the last six characters - as such `ż` represents 0, `¡` represents 1 and `ẏ` represents 249. As an example `“©ṭBF’` represents the digits [7, 225, 67, 71] which evaluates to `123454321`. Once again `“` may be used to split these into a list.
+* `’` terminates a base-250 number. The result is the evaluation of the characters as digits of a base 250 number using the (1-based) [code page](https://github.com/DennisMitchell/jelly/wiki/Code-page) indices without the last six characters - as such `¡` represents 1, `ẏ` represents 249 and `ż` represents 250. As an example `“©ṭBF’` represents the digits [7, 225, 67, 71] which evaluates to `123454321`. Once again `“` may be used to split these into a list.
 
 * `«` is currently unassigned.
 

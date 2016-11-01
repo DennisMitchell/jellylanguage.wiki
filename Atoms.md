@@ -191,6 +191,10 @@ Symbol|Function
 ## `Æ` atoms (arithmetic monads)
 Symbol|Function
 ------|--------
+`Æ!`|Convert from integer to factorial base.
+`Æ¡`|Convert from factorial base to integer.
+`Æ?`|Convert from integer to primorial base.
+`Æ¿`|Convert from primorial base to integer.
 `Æ½`|Compute the integer square root of **z**.
 `ÆA`|Arccosine.
 `ÆC`|Count the primes less or equal to **z**.

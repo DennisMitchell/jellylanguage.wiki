@@ -280,7 +280,7 @@ Symbol|Function
 `œ-`|Multiset difference.
 `œ^`|Multiset symmetric difference.
 `œ¿`|Index of permutation **x** in a list of all permutations of **x**'s items sorted by their index in **y**.
-`œ?`|Permutation at index **x** of the items in **y** (where **y* defines the sort order of those items).
+`œ?`|Permutation at index **x** of the items in **y** (where **y** defines the sort order of those items).
 `œc`|Combinations without replacement.
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.

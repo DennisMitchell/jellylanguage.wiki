@@ -280,7 +280,7 @@ Symbol|Function
 `œc`|Combinations without replacement.
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.
-`œs`|Split **x** into **y** chunks of similar lengths **y**.
+`œs`|Split **x** into **y** chunks of similar lengths.
 `œ|`|Multiset union.
 `œS`|After sleeping for **y** seconds, return **x**.
 `œṣ`|Split **x** around sublists equal to **y**.

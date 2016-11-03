@@ -250,6 +250,8 @@ Symbol|Function
 Symbol|Function
 ------|--------
 `Œ!`|All permutations of **z**. May contain duplicates.
+`Œ¿`|Index of permutation **z** in a lexicographically sorted list of all permutations of **z**'s items.
+`Œ?`|Shortest permutation of items `[1,2,...,N]` which would yield **z** via `Œ¿`.
 `ŒB`|Bounce; yield `z[:-1] + z[::-1]`. Vectorizes at depth 1.
 `ŒḄ`|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize.
 `ŒD`|Diagonals of a matrix. Starts with the main diagonal.
@@ -277,6 +279,8 @@ Symbol|Function
 `œ&`|Multiset intersection.
 `œ-`|Multiset difference.
 `œ^`|Multiset symmetric difference.
+`œ¿`|Index of permutation **x** in a list of all permutations of **x**'s items sorted by their index in **y**.
+`œ?`|Permutation at index **x** of the items in **y** (where **y* defines the sort order of those items).
 `œc`|Combinations without replacement.
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.

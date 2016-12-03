@@ -242,7 +242,7 @@ Another family of quicks is `¤$¥`. These three look *backwards* through the li
 These serve more or less the same purpose as `øµð`, but they work “locally”: they operate on the links immediately before it, instead of splitting up the entire link definition. They’re often useful if you just need to combine two atoms into something that acts like a single atom in a jiffy. In fact, we could’ve written our `Cð+×µH` example one byte shorter: `C+×¥H` achieves the same thing, with `¥` wrapping `+×`, and the resulting compound (`+×¥`) functioning as a single dyad.
 
 ### 6.3&emsp;The register
-Jelly has a register! Yes, just the one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register. Its current value can be retrieved using the built-in nilad `®`.
+Jelly has a register! Yes, just one. The quick `©` will pop a link and replace it with one that is functionally identical, but saves its result in the register. Its current value can be retrieved using the built-in nilad `®`.
 
 ### 6.4&emsp;Updates
 By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4]`, and `4R²` squares each element in that range. You can modify a link to operate on just one index, or a list of indices, using the quick `¦`. It pops an index (list), and then a link, and pushes back one that works only where you want it to: `²1¦` squares the first element of its argument.

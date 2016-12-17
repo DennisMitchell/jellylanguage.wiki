@@ -16,7 +16,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `ñ` | Next link as a dyad. | `ñ`
 | `£` | Link at index n as a nilad. | `<index>£`
 | `Ŀ` | Link at index n as a monad. | `<index>Ŀ`
-| `ŀ` | Link at index n as a dyad. | `<index>ḷ`
+| `ŀ` | Link at index n as a dyad. | `<index>ŀ`
 | `¦` | Apply link to items at specific indices. | `<link><indices>¦`
 | `¡` | Repeat n times. | `<link><repetitions>¡`
 | `¿` | While loop. | `<body><condition>¿`

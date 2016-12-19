@@ -182,7 +182,7 @@ Symbol|Function
 `ØW`|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
 `Øa`|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
-`Øc`|Vowels; yield `AEIOUaeiou`.
+`Øc`|Vowels; yield `'AEIOUaeiou'`.
 `Øe`|Euler's number
 `Øh`|Hexadecimal digits; yield `'0123456789abcdef'`.
 `Øp`|Phi (golden ratio)

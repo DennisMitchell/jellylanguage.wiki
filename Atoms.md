@@ -173,7 +173,7 @@ Symbol|Function
 ------|--------
 `ØA`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
 `ØB`|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
-`ØC`|Consonants; yield `BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz`.
+`ØC`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz'`.
 `ØD`|Digits; yield `'0123456789'`.
 `ØH`|Hexadecimal digits; yield `'0123456789ABCDEF'`.
 `ØP`|Pi

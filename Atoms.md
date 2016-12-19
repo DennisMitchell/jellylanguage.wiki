@@ -54,7 +54,7 @@ Symbol|Function
 `S`|Sum of a list.
 `T`|Return all indices of **z** that correspond to truthy elements.
 `U`|Upend; reverse an array.
-`V`|Eval **z** as Jelly code, with no arguments.
+`V`|Eval **z** as Jelly code, with no arguments. If **z** is a list, it maps Python's `str` function to all of **z**'s elements, concatenates them and then eval's the result. Vectorizes at depth 1.
 `W`|Wrap; return `[z]`.
 `X`|Random; choose a random item from **z** if **z** is a list, or from 1 to **z** inclusive if **z** is a positive integer. If **z** = 0, return **z**. Error if **z** is negative or a decimal.
 `Y`|Join **z**, separating by linefeeds.

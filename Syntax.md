@@ -31,7 +31,7 @@ The following is a simple description of string literals. A more complete descri
 | `“` | Begins a string literal, and separates a list of strings inside a string literal. | `“12“34”`
 | `”` | Terminates a regular string or a list of strings. Without `“`, a character literal. | `“1234”`
 | `»` | Terminates a dictionary-compressed string. | `“1234»`
-| `‘` | Terminates a code-page index list. | `“12“34‘`
+| `‘` | Terminates a code-page index list. Jelly's version of `ord()`. | `“12“34‘`
 | `’` | Terminates a base-250 number. | `“1234’`
 
 ## Other syntax characters

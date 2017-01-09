@@ -223,6 +223,7 @@ Symbol|Function
 `ÆṢ`|Arcsine.
 `ÆṬ`|Arctangent.
 `ÆḊ`|Determinant. For non-square **z**, computes **det(zz<sup>T</sup>)<sup>½</sup>**; if **z** is a row vector, this is its norm.
+`ÆḞ`|Returns the **z**th item in the Fibonacci sequence.
 `ÆṪ`|Totient function.
 `Æḍ`|Proper divisor count.
 `Æṣ`|Proper divisor sum.

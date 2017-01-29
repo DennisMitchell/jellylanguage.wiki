@@ -46,5 +46,6 @@ The following is a simple description of string literals. A more complete descri
 | `ȷ` | Decimal number, as in `2e6` for `2000000`. Without arguments, `1000`. | `xȷy`
 | `-` | Negative number. Without arguments, `-1`. | `-5`
 | `.` | Decimal number. Without arguments, `0.5`. | `1.2`
-| `[` | Begins a list. | `[2]`
-| `]` | Ends a list. | `[2]`
+| `,` | Separate elements of a list. If any of the arguments is not a literal, or spaces separate the arguments, `,` will be treated as the "pair" atom instead. | `x,y`
+| `[` | Begins a comma-separated list. | `[2]`
+| `]` | Ends a comma-separated list. | `[2]`

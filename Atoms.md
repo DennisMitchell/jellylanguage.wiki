@@ -147,6 +147,7 @@ Symbol|Function
 `ḍ`|If **x** divides **y**, then **1**, else **0**.
 `ị`|Return the element of **y** at index **x**.
 `ḷ`|Left argument; return **x**.
+`ṃ`|Base decompression; convert **x** to base length(**y**) then index into **y**
 `ọ`|Order, multiplicity, valuation; how many times is **x** divisible by **y**?
 `ṛ`|Right argument; return **y**.
 `ṣ`|Split list **x** at occurrences of **y**.

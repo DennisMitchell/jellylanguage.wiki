@@ -181,6 +181,7 @@ Symbol|Function
 `ØQ`|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
 `ØV`|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
 `ØW`|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
+`ØY`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXZbcdfghjklmnpqrstvwxz'`.
 `Øa`|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
 `Øc`|Vowels; yield `'AEIOUaeiou'`.
@@ -189,6 +190,7 @@ Symbol|Function
 `Øp`|Phi (golden ratio)
 `Øq`|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.
 `Øv`|Yield `'Ṙv'`.
+`Øy`|Vowels; yield `'AEIOUYaeiouy'`.
 
 ## `Æ` atoms (arithmetic monads)
 Symbol|Function

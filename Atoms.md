@@ -242,6 +242,7 @@ Symbol|Function
 `æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
 `æ*`|Matrix power.
 `æA`|Arctangent with two arguments, i.e., `atan2()`.
+`æR`|Inclusive prime range, from **x** to **y**.
 `æi`|Modular inverse of **x**, modulo **y**, or if none exists, **0**.
 `æl`|Lowest common multiple (LCM).
 `ær`|Round **x** to the nearest multiple of **10<sup>&minus;y</sup>**.
@@ -259,6 +260,7 @@ Symbol|Function
 `Œ?`|Shortest permutation of items `[1,2,...,N]` which would yield **z** via `Œ¿`.
 `ŒB`|Bounce; yield `z[:-1] + z[::-1]`. Vectorizes at depth 1.
 `ŒḄ`|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize.
+`ŒḂ`|Check if **z** is a palindrome. For integers, short for `DŒḂ$`.
 `ŒD`|Diagonals of a matrix. Starts with the main diagonal.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).

@@ -6,7 +6,7 @@ For now, this is just a list of Jelly syntax characters. An explanation will be 
 
 ## Literals
 
-Literal digits together are not added individually, but as a single number. `23` is the nilad 23. Use spaces to separate tokens `2 3` for 2, then 3.
+Literal digits together are not added individually, but as a single number. `23` is the nilad 23. Use spaces to separate tokens `2 3` for 2, then 3. Leading `0`s are counted as separate literals, e.g. `00103` is the same as `0 0 103`.
 
 | Symbol | Description
 |--------|------------

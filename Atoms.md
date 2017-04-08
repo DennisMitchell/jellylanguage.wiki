@@ -139,7 +139,7 @@ Symbol|Function
 `x`|Times; repeat the elements of **x** **y** times.
 `y`|Translate the elements of **y** according to the mapping in **x**.
 `z`|Zip; transpose **x** with filler **y**.
-`|`|Bitwise OR.
+`\|`|Bitwise OR.
 `⁼`|Equals. Does not vectorize.
 `⁻`|Not equals. Does not vectorize.
 `ạ`|Absolute difference.
@@ -292,7 +292,7 @@ Symbol|Function
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.
 `œs`|Split **x** into **y** chunks of similar lengths.
-`œ|`|Multiset union.
+`œ\|`|Multiset union.
 `œS`|After sleeping for **y** seconds, return **x**.
 `œṣ`|Split **x** around sublists equal to **y**.
 `œċ`|Combinations with replacement.

@@ -279,6 +279,7 @@ Symbol|Function
 `ŒR`|List from &minus;abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|Python's string representation.
 `ŒT`|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.
+`ŒV`|Evaluate Python code **z**.
 
 ## `œ` atoms (other dyads)
 Symbol|Function

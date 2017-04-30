@@ -157,7 +157,7 @@ Symbol|Function
 `ċ`|Count the occurrences of **y** in **x**.
 `ḟ`|Filter; remove the elements from **x** that are in **y**.
 `ḣ`|Head; return `x[:y]`.
-`ṁ`|Mold; reshape the content of **x** like the content of **y**.
+`ṁ`|Mold; reshape the content of **x** like the content of **y**. Reuses the content of **x** if necessary.
 `ȯ`|Logical OR. Does not vectorize.
 `ṗ`|Cartesian power.
 `ṙ`|Rotate **x** **y** units to the left.

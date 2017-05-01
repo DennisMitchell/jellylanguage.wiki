@@ -145,7 +145,7 @@ Symbol|Function
 `ạ`|Absolute difference.
 `ḅ`|Convert from base **y** to integer.
 `ḍ`|If **x** divides **y**, then **1**, else **0**.
-`ị`|Return the element of **y** at index **x**.
+`ị`|Return the element of **y** at index **x % len(y)**.
 `ḷ`|Left argument; return **x**.
 `ṃ`|Base decompression; convert **x** to base length(**y**) then index into **y**.
 `ọ`|Order, multiplicity, valuation; how many times is **x** divisible by **y**?

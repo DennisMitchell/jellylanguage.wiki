@@ -42,6 +42,7 @@ The following is a simple description of string literals. A more complete descri
 | `ø` | Starts a separate niladic chain. | `ø<link>`
 | `µ` | Starts a separate monadic chain. | `µ<link>`
 | `ð` | Starts a separate dyadic chain. | `ð<link>`
+| `ɓ` | Starts a separate dyadic chain with reversed arguments. | `ɓ<link>`
 | `ı` | Complex number. Without arguments, `1j`. | `xıy`
 | `ȷ` | Decimal number, as in `2e6` for `2000000`. Without arguments, `1000`. | `xȷy`
 | `-` | Negative number. Without arguments, `-1`. | `-5`

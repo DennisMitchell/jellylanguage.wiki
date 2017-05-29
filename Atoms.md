@@ -177,6 +177,7 @@ Symbol|Function
 `ØC`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz'`.
 `ØD`|Digits; yield `'0123456789'`.
 `ØH`|Hexadecimal digits; yield `'0123456789ABCDEF'`.
+`ØJ`|Jelly's codepage.
 `ØP`|Pi
 `ØQ`|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
 `ØV`|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
@@ -262,10 +263,11 @@ Symbol|Function
 `ŒḄ`|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize.
 `ŒḂ`|Check if **z** is a palindrome. For integers, short for `DŒḂ$`.
 `ŒD`|Diagonals of a matrix. Starts with the main diagonal.
+`ŒG`|GET request **z**. `http://` is prepended by default.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).
-`Œl`|Lower case.
 `Œg`|Group runs of equal elements.
+`Œl`|Lower case.
 `Œr`|Run-length encode. `“aab”Œr` is `[['a', 2], ['b', 1]]`.
 `Œṙ`|Run-length decode. Right inverse of `Œr`.
 `Œs`|Swap case.

@@ -86,9 +86,7 @@ As a special shortcut, a two-character string literal consists of `⁾`, followe
 
 Another shortcut, `⁽` is also available to cut a byte or two from some relatively small integers.  
 The two bytes following `⁽` are evaluated as a base-250 number using the 1-based code-page indexes as digits and then mapped onto a split range: `[1001=⁽¡¡, 1002=⁽¡¢, ..., 32249=⁽|ẏ, 32250=⁽|ż] + [-31349=⁽}¡, -31348=⁽}¢, ..., -101=⁽żẏ, -100=⁽żż]`  
-[Here](https://tio.run/nexus/jelly#RZJXU1NRFIXf@RX2hiUGKYoK9t6wV1TE3ivYhhtKMAE1ZIaACgZIwqgBSSDk7HMDmTnn5swN/2KdPxLPjDP6tPfDmrVm7f2VGqsrPTJUW6/bhrQ1JzIeJy8yZmsp5BrK3WxzvcjUlYG1eys9sIO67ZsYEaNiTMREXCTED5EUkyIj5kRe@5KyS/rlZxmSETlQ6JPD8rtMyHE55aTcrEzJrGSFsJxftHjJ0mXLV6xctXpN@dp16zd4NnorNlVWVdds3lK7ddv2uvodO3ft3rN33/4DBw8dPnL02PETDSdPnT5z9tz5CxcvXb7SePXa9aYbzTdv3b5z9979Bw8fPX7y9NnzFy9ftbS@fvP23XsxK6YEibSY1taMtkyXWW1ltcW0Rdri2rK1lTMFtTWvLOVXARVSYTWgU5NqSMVUUqXdWDGsuosR1VeMFhNqsJgqplV8IVrMLfjUxELQjYNHwTrAesAZWAx2ACwNNgvygbpg94C@gEZBSdgx0Dx4N@wZ8D43AeZzjDrg9IMNO8Zm1Jly8qA2UIc7CeoHDYCioJ/gXeAB8I8FG3wErBOsF5zA4uYRYNNgWVA7yA@7F/QVNAaagB0H5cE/wM6Ah91x8zrHqINOBOy7Y2zGCibKAnW6v0ER0CBoBPQL3A8eBP9UyBkUysqrvDUGDP9/MGToHxeNZrY2/UWjzAmYe5ouJoqiIuPkS6VShdfg8gc) is a program to translate to these literals, although do note that a few numbers may be made in a shorter way, depending on their surroundings (for example `2000=⁽¤ż`, could be `2ȷ`; and `-255=⁽ż^` could be `⁹C`).
-
-
+[Here](https://tio.run/nexus/jelly#@x9vbmpweKK1w6OGuY8a9x7aanBk/6GtQFbF0T1B2ie2pzoc2mrP9XBHs5GpwcPd3YdneHFpmxlZAPW0I/QcngjXEg@kK5MhuriOdD1q3PNwx7wTyx/uXHBo65H9////NzYCmgQA) is a program to translate to these literals, although do note that a few numbers may be made in a shorter way, depending on their surroundings (for example `2000=⁽¤ż`, could be `2ȷ`; and `-255=⁽ż^` could be `⁹C`).
 
 #### 3.1.3&emsp;List terminators
 

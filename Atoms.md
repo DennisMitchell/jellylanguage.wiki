@@ -177,7 +177,7 @@ Symbol|Function
 `ØC`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz'`.
 `ØD`|Digits; yield `'0123456789'`.
 `ØH`|Hexadecimal digits; yield `'0123456789ABCDEF'`.
-`ØJ`|Jelly's codepage.
+`ØJ`|Yield Jelly's codepage.
 `ØP`|Pi
 `ØQ`|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
 `ØV`|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
@@ -192,6 +192,7 @@ Symbol|Function
 `Øq`|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.
 `Øv`|Yield `'Ṙv'`.
 `Øy`|Vowels; yield `'AEIOUYaeiouy'`.
+`ØṖ`|Yield the set of printable ASCII chars.
 
 ## `Æ` atoms (arithmetic monads)
 Symbol|Function

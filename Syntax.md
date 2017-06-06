@@ -33,6 +33,8 @@ The following is a simple description of string literals. A more complete descri
 | `»` | Terminates a dictionary-compressed string. | `“1234»`
 | `‘` | Terminates a code-page index list. Jelly's version of `ord()`. | `“12“34‘`
 | `’` | Terminates a base-250 number. | `“1234’`
+| `⁾` | Begins a 2-char string literal. | `⁾12`
+| `⁽` | Begins a 2-digit base-250 number. If the number is larger than 31500, subtracts 62850, otherwise adds 750.| `⁽12`
 
 ## Other syntax characters
 

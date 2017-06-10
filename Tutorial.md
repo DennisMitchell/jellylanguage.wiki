@@ -256,6 +256,12 @@ By default, many operations vectorize over lists: `4R` is the range `[1, 2, 3, 4
 ### 6.5&emsp;Repeating links
 To apply a link multiple times, you can use `¡`. For example, `H8¡` is the link “halve eight times”. `ÆẠȷ¡` computes the [Dottie number](http://mathworld.wolfram.com/DottieNumber.html).
 
+If the repeated link is a dyad, matters are more complicated:
+
+* If a dyad is repeated **0** times, then the left argument is returned.
+* If a dyad is repeated **1** time, it's the same as just calling the dyad itself.
+* If a dyad is repeated **n ≥ 2** times, the result is the dyad called with itself repeated **n – 1** times as the left argument, and itself repeated **n – 2** times as the right argument.
+
 `Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
 
 ### 6.6&emsp;Reducing

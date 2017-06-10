@@ -258,9 +258,9 @@ To apply a link multiple times, you can use `¡`. For example, `H8¡` is the lin
 
 If the repeated link is a dyad, matters are more complicated:
 
-* If a dyad is repeated **0** times, then the left argument is returned.
-* If a dyad is repeated **1** time, it's the same as just calling the dyad itself.
-* If a dyad is repeated **n ≥ 2** times, the result is the dyad called with itself repeated **n – 1** times as the left argument, and itself repeated **n – 2** times as the right argument.
+* If a dyad is repeated **0** times, then the left argument is returned. For example, `4+0¡5` would return `4`.
+* If a dyad is repeated **1** time, it's the same as just calling the dyad itself. For example, `7×1¡8` would return `56`.
+* If a dyad is repeated **n ≥ 2** times, the result is the dyad called with itself repeated **n – 1** times as the left argument, and itself repeated **n – 2** times as the right argument. For example, `6+2¡7` would return `19`.
 
 `Ð¡` is like `¡`, but returns initial and intermediate results: `8H3Ð¡` returns `[8,4,2,1]`, all steps in the process of halving `8` thrice.
 

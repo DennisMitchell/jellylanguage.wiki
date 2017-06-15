@@ -97,6 +97,7 @@ Symbol|Function
 `Ṫ`|Tail; pop and return the last element of **z**. Modifies **z**.
 `Ẇ`|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|Shuffle; return a random permutation of **z**.
+`Ẏ`|Tighten; dump all lists inside **z**.
 `‘`|Increment; compute **z + 1**.
 `’`|Decrement; compute **z &minus; 1**.
 

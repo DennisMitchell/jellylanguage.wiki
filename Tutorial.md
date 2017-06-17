@@ -286,7 +286,7 @@ This is concatenation, which concatenates the given lists and gives `[1, 2, 3, 4
 
 * `[1,2,3];€[4,5,6]`
 
-The `€` quick here causes the concatenation to map over the left argument - meaning it applies the concatenation to each element in the left argument against the given left argument. It gives `[[1, 4, 5, 6], [2, 4, 5, 6], [3, 4, 5, 6]]`.
+The `€` quick here causes the concatenation to map over the left argument - meaning it applies the concatenation to each element in the left argument against the given right argument. It gives `[[1, 4, 5, 6], [2, 4, 5, 6], [3, 4, 5, 6]]`.
 
 * `1+[1,2,3,4,5]`
 

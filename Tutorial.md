@@ -280,19 +280,24 @@ There are some useful variants of this operation:
 ### 6.7&emsp;Mapping
 The quicks `€` and `Ð€` map the preceding link over its left or right argument, respectively. This is useful for lists; instead of applying the dyad to the list itself, it will apply the dyad to each element of the list individually (against the other argument) and return a list of all the results. Essentially, you can use this quick to force vectorization on a link that does not normally vectorize. Here are some useful examples.
 
-`[1,2,3];[4,5,6]`
+* `[1,2,3];[4,5,6]`
+
 This is concatenation, which concatenates the given lists and gives `[1, 2, 3, 4, 5, 6]`.
 
-`[1,2,3];€[4,5,6]`
+* `[1,2,3];€[4,5,6]`
+
 The `€` quick here causes the concatenation to map over the left argument - meaning it applies the concatenation to each element in the left argument against the given left argument. It gives `[[1, 4, 5, 6], [2, 4, 5, 6], [3, 4, 5, 6]]`.
 
-`1+[1,2,3,4,5]`
+* `1+[1,2,3,4,5]`
+
 This is the normal addition which vectorizes. It has left depth and right depth 0, meaning that it acts on atoms of both arguments. Here, its left argument has depth 0 while its right argument has depth 1, so it is called on the left argument and each element of the right argument. In symbols, it becomes `[1+1, 1+2, 1+3, 1+4, 1+5]` which evaluates to `[2, 3, 4, 5, 6]`. 
 
-`1+€[1,2,3,4,5]`
+* `1+€[1,2,3,4,5]`
+
 The € makes the preceding dyad act on every element of the left argument. However, the left argument here is not iterable, so it is made to be an iterable by making it to be a range. 1 becomes `[1]`. If it were 2, it would have become `[1, 2]`. So, we now need to evaluate `[1] +€ [1, 2, 3, 4, 5]`. As I have said, € makes the dyad act on each element of the left argument, independently. So, we need to now evaluate `[1 + [1, 2, 3, 4, 5]]`. By the same token of the previous paragraph, we get `[[2, 3, 4, 5, 6]]`. As singleton arrays are not displayed, it seems like the output is one-dimensional. Adding `ŒṘ` to the end will make the truth apparent. 
 
-`1+Ð€[1,2,3,4,5]`
+* `1+Ð€[1,2,3,4,5]`
+
 The right argument is already iterable, so nothing is done in this stage. Then, the dyad is applied independently to each element of the right argument, causing we to have `[1+1, 1+2, 1+3, 1+4, 1+5]` which evaluates to `[2, 3, 4, 5, 6]`, being coincidentally the same with the first case.
 
 For an example where all three are different, consider `[1,3,5,7,9]+Ð€[1,2,3,4,5]` vs. `[1,3,5,7,9]+€[1,2,3,4,5]` vs. `[1,3,5,7,9]+[1,2,3,4,5]`.

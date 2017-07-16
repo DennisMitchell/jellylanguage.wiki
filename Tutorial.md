@@ -6,13 +6,13 @@ Jelly is a tacit programming language. This means you define links (functions) b
 
 The **arity** of a link is a *very crucial* concept. All of the **atoms** – the built-ins, like `+` and `½` – have fixed arities. Links are sorted into three categories, depending on their arity:
 
-> * **Nilads** take no arguments (arity 0); other than some I/O and stateful commands, they mostly represent constant values. For example, the literal `3` is a nilad.
+ * **Nilads** take no arguments (arity 0); other than some I/O and stateful commands, they mostly represent constant values. For example, the literal `3` is a nilad.
 
-> * **Monads** take one argument (arity 1). (There’s no connection to *functional programming* monads here.) For example, `H` (halve) is a monad.
+ * **Monads** take one argument (arity 1). (There’s no connection to *functional programming* monads here.) For example, `H` (halve) is a monad.
 
-> * **Dyads** take two arguments (arity 2): a left and a right argument. For example, `+` is a dyad.
+ * **Dyads** take two arguments (arity 2): a left and a right argument. For example, `+` is a dyad.
 
-> (Using adjectives, we say that a link is *niladic*, *monadic*, or *dyadic*.)
+ (Using adjectives, we say that a link is *niladic*, *monadic*, or *dyadic*.)
 
 So what’s the arity of the links we define when writing a program? By default, they are *variadic* – that is, it’s up to the *caller* to specify how many arguments to use, and in the case of the **main link**, it depends on how many arguments the program is passed.
 

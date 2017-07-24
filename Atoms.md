@@ -280,6 +280,7 @@ Symbol|Function
 `ŒṖ`|Partition of **z** (**z** must be a list).
 `ŒḌ`|Reconstruct matrix from its diagonals.
 `ŒḊ`|Depth.
+`ŒQ`|Distinct sieve.
 `ŒR`|List from &minus;abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|Python's string representation.
 `ŒT`|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.

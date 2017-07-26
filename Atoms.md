@@ -246,6 +246,7 @@ Symbol|Function
 `æ*`|Matrix power.
 `æA`|Arctangent with two arguments, i.e., `atan2()`.
 `æR`|Inclusive prime range, from **x** to **y**.
+`æc`|Convolution of **x** and **y**.
 `æi`|Modular inverse of **x**, modulo **y**, or if none exists, **0**.
 `æl`|Lowest common multiple (LCM).
 `ær`|Round **x** to the nearest multiple of **10<sup>&minus;y</sup>**.

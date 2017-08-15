@@ -218,6 +218,7 @@ Symbol|Function
 `Æe`|Exponential function.
 `Æf`|Compute the array of primes whose product is **z**.
 `Æl`|Natural logarithm.
+`Æm`|Arithmetic mean.
 `Æn`|Next; generate the closest prime strictly greater than **z**.
 `Æp`|Previous; generate the closest prime strictly less than **z**.
 `Ær`|Find the roots of a polynomial, given a list of coefficients.
@@ -232,8 +233,10 @@ Symbol|Function
 `ÆḞ`|Returns the **z**th item in the Fibonacci sequence.
 `ÆṪ`|Totient function.
 `Æḍ`|Proper divisor count.
+`Æṃ`|Mode. Vectorizes.
 `Æṣ`|Proper divisor sum.
 `Æṛ`|Construct the polynomial with roots **z**. Returns list of coefficients.
+`Æṁ`|Median. Vectorizes.
 `Æ°`|Convert **z** from radians to degrees.
 `Æ²`|If **z** is a square, then **1**, else **0**.
 

@@ -39,6 +39,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `Þ` | Sort by some key function. | `<monad>Þ`
 | `Ƥ` | Map a link over prefixes, and if given a `<nilad>`, overlapping infixes if positive, or the overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>Ƥ` or `<monad><nilad>Ƥ`
 | `ÐƤ` | Map a link over suffixes, and if given a `<nilad>`, non-overlapping infixes if positive, or the non-overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>ÐƤ` or `<monad><nilad>ÐƤ`
+| `ƙ` | Map a link over the groups formed by identical items. | `<monad>ƙ`
 | `Ð€` | Each. Map a link over its right argument. | `<dyad>Ð€`
 | `Ð¡` | Like `¡`. Collects all intermediate results.
 | `Ð¿` | Like `¿`. Collects all intermediate results.

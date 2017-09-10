@@ -66,6 +66,7 @@ Symbol|Function
 `Ạ`|All; return **0** if **z** contains a falsey value, else **1**.
 `Ḅ`|Convert from binary to integer.
 `Ḍ`|Convert from decimal to integer.
+`Ẹ`|Any; return **1** if **z** contains a truthy value, else **0**.
 `Ḥ`|Double; compute **2z**.
 `Ị`|Insignificant; return **abs(z) ≤ 1**.
 `Ḳ`|Split **z** at spaces.

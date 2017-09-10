@@ -80,7 +80,7 @@ Symbol|Function
 `Ụ`|Grade the list **z** up, i.e., sort its indices by their values.
 `Ṿ`|Uneval; right inverse of `V`.
 `Ỵ`|Split **z** at linefeeds.
-`Ȧ`|Any and all; return **0** if **z** is empty or contains a falsey value, else **1**.
+`Ȧ`|Any and all; return **0** if **z** is empty, or contains **0** when flattened, else **1**.
 `Ḃ`|Bit; return `z % 2`.
 `Ċ`|Ceil; round **z** up to the nearest integer. Imag. part for complex **z**.
 `Ḋ`|Dequeue; return `z[1:]`.

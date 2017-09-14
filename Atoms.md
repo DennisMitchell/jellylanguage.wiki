@@ -283,7 +283,7 @@ Symbol|Function
 `ŒP`|Powerset of **z**. May contain duplicates.
 `Œp`|Cartesian product of **z**'s items.
 `ŒṖ`|Partition of **z** (**z** must be a list).
-`Œṗ`|Integer partitions of **z** (ways to sum positive integers to Z)
+`Œṗ`|Integer partitions of **z** (ways to sum positive integers to **z**)
 `ŒḌ`|Reconstruct matrix from its diagonals.
 `ŒḊ`|Depth.
 `ŒQ`|Distinct sieve.

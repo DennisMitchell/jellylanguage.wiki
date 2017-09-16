@@ -226,6 +226,7 @@ Symbol|Function
 `Æs`|Divisor sum.
 `Æv`|Count distinct prime factors.
 `ÆẠ`|Cosine.
+`ÆĊ`|Return the **z**th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number)
 `ÆḌ`|Proper divisors.
 `ÆẸ`|Inverse of `ÆE`.
 `ÆṢ`|Arcsine.

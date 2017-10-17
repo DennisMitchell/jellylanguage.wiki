@@ -229,11 +229,11 @@ Symbol|Function
 `ÆĊ`|Returns the **z**th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number)
 `ÆḌ`|Proper divisors.
 `ÆẸ`|Inverse of `ÆE`.
-`ÆĿ`|Returns the **z**th [Lucas number](https://en.wikipedia.org/wiki/Lucas_number)
 `ÆṢ`|Arcsine.
 `ÆṬ`|Arctangent.
 `ÆḊ`|Determinant. For non-square **z**, computes **det(zz<sup>T</sup>)<sup>½</sup>**; if **z** is a row vector, this is its norm.
 `ÆḞ`|Returns the **z**th item in the Fibonacci sequence.
+`ÆĿ`|Returns the **z**th [Lucas number](https://en.wikipedia.org/wiki/Lucas_number)
 `ÆṪ`|Totient function.
 `Æḍ`|Proper divisor count.
 `Æṃ`|Mode. Vectorizes.

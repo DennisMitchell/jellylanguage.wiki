@@ -248,7 +248,7 @@ Symbol|Function
 ------|--------
 `æ.`|Dot product of two vectors (real/complex).
 `æ×`|Matrix multiplication.
-`æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](http://jelly.tryitonline.net/#code=MTAwUsOmJTQ&input=&args=&debug=on) to get the hang of it.
+`æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](https://tio.run/##y0rNyan8/9/QwCDo8DJVk///AQ) to get the hang of it.
 `æ*`|Matrix power.
 `æA`|Arctangent with two arguments, i.e., `atan2()`.
 `æR`|Inclusive prime range, from **x** to **y**.

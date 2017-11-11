@@ -74,7 +74,7 @@ Symbol|Function
 `Ṃ`|Minimum.
 `Ṇ`|Logical NOT. Does not vectorize.
 `Ọ`|Chr; cast to character.
-`Ṛ`|Reverse array Does not vectorize.
+`Ṛ`|Reverse an array. Does not vectorize.
 `Ṣ`|Sort the list **z**.
 `Ṭ`|Return a Boolean array with **1**'s at the indices in **z**.
 `Ụ`|Grade the list **z** up, i.e., sort its indices by their values.

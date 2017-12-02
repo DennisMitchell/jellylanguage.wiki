@@ -11,7 +11,6 @@ Literal digits together are not added individually, but as a single number. `23`
 | Symbol | Description
 |--------|------------
 | ` ` | Token separator.
-| `¶` | Equivalent to a literal newline.
 | `0` | The literal 0.
 | `1` | The literal 1.
 | `2` | The literal 2.
@@ -41,7 +40,7 @@ The following is a simple description of string literals. A more complete descri
 
 | Symbol | Description | Syntax
 |--------|-------------|-------
-| `<newline>` | Starts a new link | `<link><newline><line>`
+| `<newline>` or `¶` | Starts a new link | `<link><newline><line>`
 | `ø` | Starts a separate niladic chain. | `ø<link>`
 | `µ` | Starts a separate monadic chain. | `µ<link>`
 | `ð` | Starts a separate dyadic chain. | `ð<link>`

@@ -11,7 +11,7 @@ Literal digits together are not added individually, but as a single number. `23`
 | Symbol | Description
 |--------|------------
 | ` ` | Token separator.
-| `¶` | Equivalent to a newline.
+| `¶` | Equivalent to a literal newline.
 | `0` | The literal 0.
 | `1` | The literal 1.
 | `2` | The literal 2.

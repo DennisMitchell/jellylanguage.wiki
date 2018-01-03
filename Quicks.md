@@ -37,6 +37,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `}` | Turn a monad into a dyad. Uses the right argument. | `<monad>}`
 | `€` | Each. Map a link over its left argument. | `<monad/dyad>€`
 | `Þ` | Sort by some key function. | `<monad>Þ`
+| `Ɲ` | Apply a dyadic link or a monadic chain for all pair of neighboring elements. | `<any>Ɲ`
 | `Ƥ` | Map a link over prefixes, and if given a `<nilad>`, overlapping infixes if positive, or the overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>Ƥ` or `<monad><nilad>Ƥ`
 | `ƙ` | Key. Map a link over the groups formed by identical items. | `<monad>ƙ`
 | `ƭ` | Tie. Cycle through a number of links each time called.

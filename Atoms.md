@@ -304,6 +304,7 @@ Symbol|Function
 `œ¿`|Index of permutation **x** in a list of all permutations of **x**'s items sorted by their index in **y**.
 `œ?`|Permutation at index **x** of the items in **y** (where **y** defines the sort order of those items).
 `œc`|Combinations without replacement.
+`œị`|Element of **y** at multi-dimensional index **x**. If **x** is empty, return **y**. Otherwise, **y** is replaced by its element at index **x[0]** (behaves like `ị`), **x** is replaced by **x[1:]**, and the procedure is repeated.
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.
 `œs`|Split **x** into **y** chunks of similar lengths.

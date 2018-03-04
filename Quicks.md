@@ -24,7 +24,11 @@ For now this is just a list of quicks, an explanation will be added later.
 | `\` | Cumulative reduce or n-wise overlapping reduce. | `<dyad>\` or `<dyad><nilad>\`
 | `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
+| `Ɗ` | Last three links (if not part of an LCC) as a monad |
+| `Ʋ` | Last four links (if not part of an LCC) as a monad |
 | `¥` | Last two links (if not part of an LCC) as a dyad |
+| `ɗ` | Last three links (if not part of an LCC) as a dyad |
+| `ʋ` | Last four links (if not part of an LCC) as a dyad |
 | `#` | [`nfind`](https://github.com/DennisMitchell/jelly/blob/dd231009e232e231b851bc360912d91e100b4515/jelly.py#L349): Count up, collecting first n matches. | `<condition><amount>#`
 | `?` | Ternary if. | `<if-clause><else-clause><condition>?`
 | `⁺` | Duplicates the previous link.

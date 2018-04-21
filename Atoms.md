@@ -219,6 +219,8 @@ Symbol|Function
 `Æd`|Divisor count.
 `Æe`|Exponential function.
 `Æf`|Compute the array of primes whose product is **z**.
+`Æi`|Separate a number **z** into **[real(z), imag(z)]**.
+`Æị`|Combines the first two elements of a list into a complex number, **z[0] + 1j*z[1]**. Missing values are replaced with zeroes and extra values are truncated.
 `Æl`|Natural logarithm.
 `Æm`|Arithmetic mean.
 `Æn`|Next; generate the closest prime strictly greater than **z**.
@@ -255,6 +257,7 @@ Symbol|Function
 `æR`|Inclusive prime range, from **x** to **y**.
 `æc`|Convolution of **x** and **y**.
 `æi`|Modular inverse of **x**, modulo **y**, or if none exists, **0**.
+`æị`|Combines **x** and **y** into a complex number as **x + 1j*y**.
 `æl`|Lowest common multiple (LCM).
 `ær`|Round **x** to the nearest multiple of **10<sup>&minus;y</sup>**.
 `æp`|Precision; round **x** to **y** significant figures.

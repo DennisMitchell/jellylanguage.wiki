@@ -21,6 +21,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `¡` | Repeat n times. | `<link><repetitions>¡`
 | `¿` | While loop. | `<body><condition>¿`
 | `/` | Reduce or n-wise reduce. | `<dyad>/` or `<dyad><nilad>/`
+| `ƒ` | Reduce or n-wise reduce with starting value. | `<dyad>ƒ` or `<dyad><nilad>ƒ`
 | `\` | Cumulative reduce or n-wise overlapping reduce. | `<dyad>\` or `<dyad><nilad>\`
 | `¤` | Nilad followed by links as a nilad. |
 | `$` | Last two links (if not part of an LCC) as a monad |
@@ -31,6 +32,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `ʋ` | Last four links (if not part of an LCC) as a dyad |
 | `#` | [`nfind`](https://github.com/DennisMitchell/jelly/blob/dd231009e232e231b851bc360912d91e100b4515/jelly.py#L349): Count up, collecting first n matches. | `<condition><amount>#`
 | `?` | Ternary if. | `<if-clause><else-clause><condition>?`
+| `Ƒ` | Check if the left argument is equal to the result. | `<link>Ƒ`
 | `⁺` | Duplicates the previous link.
 | `@` | Swaps operands. | `<dyad>@`
 | `` ` `` | Make a monad from a dyad by repeating the argument. | `` <dyad>` ``

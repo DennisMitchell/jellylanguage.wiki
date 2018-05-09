@@ -292,7 +292,7 @@ Symbol|Function
 `Œṗ`|Integer partitions of **z** (ways to sum positive integers to **z**)
 `ŒḌ`|Reconstruct matrix from its diagonals.
 `ŒḊ`|Depth.
-`ŒQ`|Distinct sieve.
+`ŒQ`|Distinct sieve. (Replace each first occurrence of a value with **1**, and all later occurrences with **0**.)
 `ŒR`|List from &minus;abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|Python's string representation.
 `ŒT`|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.

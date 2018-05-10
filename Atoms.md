@@ -240,8 +240,9 @@ Symbol|Function
 `ÆṪ`|Totient function.
 `Æḍ`|Proper divisor count.
 `Æṃ`|Mode. Vectorizes.
-`Æṣ`|Proper divisor sum.
 `Æṛ`|Construct the polynomial with roots **z**. Returns list of coefficients.
+`Æṣ`|Proper divisor sum.
+`Æṭ`|Trace.
 `Æṁ`|Median. Vectorizes.
 `Æ°`|Convert **z** from radians to degrees.
 `Æ²`|If **z** is a square, then **1**, else **0**.

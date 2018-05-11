@@ -6,3 +6,6 @@ Here is a list of aliases in the Jelly language. Those are essentially predefine
 |`Ƈ`|`Ðf`|
 |`Ɱ`|`Ð€`|
 |`Ƭ`|`ÐĿ`|
+|`Ẓ`|`ÆP`|
+|`k`|`œṗ`|
+|`ḋ`|`æ.`|

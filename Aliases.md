@@ -1,7 +1,7 @@
 Here is a list of aliases in the Jelly language. Those are essentially predefined pieces of code. They are not replaced within quoted literals.
 
-|Alias|String|
-|-----|------|
+|Alias|Code|
+|-----|----|
 |`)`|`µ€`|
 |`Ƈ`|`Ðf`|
 |`Ɱ`|`Ð€`|

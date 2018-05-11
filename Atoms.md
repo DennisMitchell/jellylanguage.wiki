@@ -79,7 +79,7 @@ Symbol|Function
 `Ṭ`|Return a Boolean array with **1**'s at the indices in **z**.
 `Ụ`|Grade the list **z** up, i.e., sort its indices by their values.
 `Ṿ`|Uneval; right inverse of `V`.
-`Ẉ`|Get the length of each element of **x**.
+`Ẉ`|Get the length of each element of **z**.
 `Ỵ`|Split **z** at linefeeds.
 `Ȧ`|Any and all; return **0** if **z** is empty, or contains a falsey value when flattened, else **1**.
 `Ḃ`|Bit; return `z % 2`.

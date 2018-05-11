@@ -99,6 +99,8 @@ Symbol|Function
 `Ẇ`|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|Shuffle; return a random permutation of **z**.
 `Ẏ`|Tighten; dump all lists inside **z**.
+`§`|Sum. Vectorizes at depth 1.
+`Ä`|Cumulative sum.
 `‘`|Increment; compute **z + 1**.
 `’`|Decrement; compute **z &minus; 1**.
 
@@ -175,6 +177,16 @@ Symbol|Function
 ## `Ø` atoms (assorted nilads)
 Symbol|Function
 ------|--------
+`Ø½`|Yield `[1, 2]`.
+`Ø%`|Yield `4294967296` (**2<sup>32</sup>**).
+`Ø(`|Parentheses; yield `'()'`.
+`Ø+`|Signs; yield `[1, -1]`.
+`Ø-`|Signs; yield `[-1, 1]`.
+`Ø.`|Bits; yield `[0, 1]`.
+`Ø0`|Zeroes; yield `[0, 0]`.
+`Ø1`|Ones; yield `[1, 1]`.
+`Ø2`|Twos; yield `[2, 2]`.
+`Ø<`|Angle brackets; yield `'<>'`.
 `ØA`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
 `ØB`|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
 `ØC`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz'`.
@@ -186,6 +198,8 @@ Symbol|Function
 `ØV`|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
 `ØW`|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
 `ØY`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXZbcdfghjklmnpqrstvwxz'`.
+`Ø[`|Square brackets; yield `'[]'`.
+`Ø^`|Slashes; 
 `Øa`|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
 `Øc`|Vowels; yield `'AEIOUaeiou'`.
@@ -195,6 +209,9 @@ Symbol|Function
 `Øq`|Qwerty; yield `['qwertyuiop', 'asdfghjkl', 'zxcvbnm']`.
 `Øv`|Yield `'Ṙv'`.
 `Øy`|Vowels; yield `'AEIOUYaeiouy'`.
+`Ø{`|Curly brackets; yield `'{}'`.
+`Ø°`|Yield `360`.
+`Ø⁷`|Yield `128` (**2<sup>7</sup>**).
 `ØṖ`|Yield the set of printable ASCII chars.
 
 ## `Æ` atoms (arithmetic monads)
@@ -255,6 +272,7 @@ Symbol|Function
 `æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](https://tio.run/##y0rNyan8/9/QwCDo8DJVk///AQ) to get the hang of it.
 `æ*`|Matrix power.
 `æA`|Arctangent with two arguments, i.e., `atan2()`.
+`æC`|Convolution power.
 `æR`|Inclusive prime range, from **x** to **y**.
 `æc`|Convolution of **x** and **y**.
 `æi`|Modular inverse of **x**, modulo **y**, or if none exists, **0**.

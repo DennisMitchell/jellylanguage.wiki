@@ -229,7 +229,7 @@ Symbol|Function
 `ÆE`|Compute the array of exponents of **z**'s prime factorization. Includes zero exponents.
 `ÆF`|Compute **z**'s prime factorization as **[prime, exponent]** pairs.
 `ÆN`|Generate the **z**<sup>th</sup> prime.
-`ÆP`|If **z** is a prime, then **1**, else **0**.
+`Ẓ`|If **z** is a prime, then **1**, else **0** (alias for `ÆP`).
 `ÆR`|Range; generate all primes between **2** and **z**.
 `ÆS`|Sine.
 `ÆT`|Tangent.
@@ -268,7 +268,7 @@ Symbol|Function
 ## `æ` atoms (arithmetic dyads)
 Symbol|Function
 ------|--------
-`æ.`|Dot product of two vectors (real/complex).
+`ḋ`|Dot product of two vectors (real/complex) (alias for `æ.`).
 `æ×`|Matrix multiplication.
 `æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](https://tio.run/##y0rNyan8/9/QwCDo8DJVk///AQ) to get the hang of it.
 `æ*`|Matrix power.
@@ -337,6 +337,6 @@ Symbol|Function
 `œS`|After sleeping for **y** seconds, return **x**.
 `œṣ`|Split **x** around sublists equal to **y**.
 `œċ`|Combinations with replacement.
-`œṗ`|Partition **y** at all truthy indices of **x**.
+`k`|Partition **y** at all truthy indices of **x** (alisa for `œṗ`).
 `œp`|Partition **y** at all truthy indices of **x**, without keeping the borders.
 `œṡ`|Split **x** at the first occurrence of **y**.

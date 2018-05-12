@@ -101,7 +101,7 @@ Symbol|Function
 `Ẋ`|Shuffle; return a random permutation of **z**.
 `Ẏ`|Tighten; dump all lists inside **z**.
 `§`|Sum. Vectorizes at depth 1.
-`Ä`|Cumulative sum.
+`Ä`|Cumulative sum. Vectorizes at depth 1.
 `‘`|Increment; compute **z + 1**.
 `’`|Decrement; compute **z &minus; 1**.
 

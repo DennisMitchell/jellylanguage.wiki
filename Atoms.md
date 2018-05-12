@@ -81,6 +81,7 @@ Symbol|Function
 `Ṿ`|Uneval; right inverse of `V`.
 `Ẉ`|Get the length of each element of **z**.
 `Ỵ`|Split **z** at linefeeds.
+`Ẓ`|If **z** is a prime, then **1**, else **0** (alias for `ÆP`).
 `Ȧ`|Any and all; return **0** if **z** is empty, or contains a falsey value when flattened, else **1**.
 `Ḃ`|Bit; return `z % 2`.
 `Ċ`|Ceil; round **z** up to the nearest integer. Imag. part for complex **z**.
@@ -100,7 +101,6 @@ Symbol|Function
 `Ẇ`|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|Shuffle; return a random permutation of **z**.
 `Ẏ`|Tighten; dump all lists inside **z**.
-`Ẓ`|If **z** is a prime, then **1**, else **0** (alias for `ÆP`).
 `§`|Sum. Vectorizes at depth 1.
 `Ä`|Cumulative sum. Vectorizes at depth 1.
 `‘`|Increment; compute **z + 1**.

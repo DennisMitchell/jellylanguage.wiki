@@ -47,14 +47,14 @@ For now this is just a list of quicks, an explanation will be added later.
 | `Ƥ` | Map a link over prefixes, and if given a `<nilad>`, overlapping infixes if positive, or the overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>Ƥ` or `<monad><nilad>Ƥ`
 | `ƙ` | Key. Map a link over the groups formed by identical items. | `<monad>ƙ`
 | `ƭ` | Tie. Cycle through a number of links each time called.
-| `Ð€` | Each. Map a link over its right argument. | `<dyad>Ð€`
+| `Ɱ` | Each (alias for `Ð€`). Map a link over its right argument. | `<dyad>Ð€`
 | `Ð¡` | Like `¡`. Collects all intermediate results.
 | `Ð¿` | Like `¿`. Collects all intermediate results.
 | `ÐƤ` | Map a link over suffixes, and if given a `<nilad>`, non-overlapping infixes if positive, or the non-overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>ÐƤ` or `<monad><nilad>ÐƤ`
-| `Ðf` | Filter. Keep all items that satisfy a condition. | `<condition>Ðf`
+| `Ƈ` | Filter (alias for `Ðf`). Keep all items that satisfy a condition. | `<condition>Ðf`
 | `Ðḟ` | Filter. Discard all items that satisfy a condition. | `<condition>Ðḟ`
 | `ÐL` | Loop. Repeat until the results are no longer unique. | `<link>ÐL`
-| `ÐĿ` | Like `ÐL`. Collects all intermediate results.
+| `Ƭ` | Like `ÐL` (alisas for `ÐĿ`). Collects all intermediate results.
 | `ÐḶ` | Like `ÐL`. Collects all results in the loop.
 | `ÐṂ` | Keep elements with minimal link value; `[e for e in z if link(e) == min(map(link, z))]`. | `<link>ÐṂ`
 | `ÐṀ` | Keep elements with maximal link value; `[e for e in z if link(e) == max(map(link, z))]`. | `<link>ÐṀ`

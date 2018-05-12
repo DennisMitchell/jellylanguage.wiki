@@ -100,6 +100,7 @@ Symbol|Function
 `Ẇ`|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|Shuffle; return a random permutation of **z**.
 `Ẏ`|Tighten; dump all lists inside **z**.
+`Ẓ`|If **z** is a prime, then **1**, else **0** (alias for `ÆP`).
 `§`|Sum. Vectorizes at depth 1.
 `Ä`|Cumulative sum. Vectorizes at depth 1.
 `‘`|Increment; compute **z + 1**.
@@ -162,6 +163,7 @@ Symbol|Function
 `ȧ`|Logical AND. Does not vectorize.
 `ḃ`|Convert from integer to bijective base **y**.
 `ċ`|Count the occurrences of **y** in **x**.
+`ḋ`|Dot product of two vectors (real/complex) (alias for `æ.`).
 `ḟ`|Filter; remove the elements from **x** that are in **y**.
 `ḣ`|Head; return `x[:y]`.
 `ṁ`|Mold; reshape the content of **x** like the content of **y**. Reuses the content of **x** if necessary.
@@ -230,7 +232,7 @@ Symbol|Function
 `ÆE`|Compute the array of exponents of **z**'s prime factorization. Includes zero exponents.
 `ÆF`|Compute **z**'s prime factorization as **[prime, exponent]** pairs.
 `ÆN`|Generate the **z**<sup>th</sup> prime.
-`Ẓ`|If **z** is a prime, then **1**, else **0** (alias for `ÆP`).
+`ÆP`|If **z** is a prime, then **1**, else **0** (has the shorter alias `Ẓ`).
 `ÆR`|Range; generate all primes between **2** and **z**.
 `ÆS`|Sine.
 `ÆT`|Tangent.
@@ -269,7 +271,7 @@ Symbol|Function
 ## `æ` atoms (arithmetic dyads)
 Symbol|Function
 ------|--------
-`ḋ`|Dot product of two vectors (real/complex) (alias for `æ.`).
+`æ.`|Dot product of two vectors (real/complex) (has the shorter alias `ḋ`).
 `æ×`|Matrix multiplication.
 `æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](https://tio.run/##y0rNyan8/9/QwCDo8DJVk///AQ) to get the hang of it.
 `æ*`|Matrix power.

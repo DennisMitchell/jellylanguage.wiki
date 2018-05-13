@@ -77,7 +77,7 @@ Symbol|Function
 `Ṛ`|Reverse **z**. Does not vectorize.
 `Ṣ`|Sort the list **z**.
 `Ṭ`|Return a Boolean array with **1**'s at the indices in **z**.
-`Ụ`|Grade the list **z** up, i.e., sort its indices by their values.
+`Ụ`|Grade the list **z** up, i.e., sort its indices by their corresponding values.
 `Ṿ`|Uneval; right inverse of `V`.
 `Ẉ`|Get the length of each element of **z**.
 `Ỵ`|Split **z** at linefeeds.
@@ -299,16 +299,20 @@ Symbol|Function
 `ŒḄ`|Bounce; yield `z[:-1] + z[::-1]`. Does not vectorize.
 `ŒḂ`|Check if **z** is a palindrome. For integers, short for `DŒḂ$`.
 `ŒD`|Diagonals of a matrix. Starts with the main diagonal.
+`ŒĖ`|Multidimensional enumerate.
 `ŒG`|GET request **z**. `http://` is prepended by default.
+`ŒĠ`|Group multidimensional indices by their corresponding values.
 `ŒJ`|Multi-dimensional indices of **z**.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).
 `Œg`|Group runs of equal elements.
 `Œl`|Lower case.
+`ŒM`|Return all multidimensional indices of **z** that correspond to maximal elements.
 `Œr`|Run-length encode. `“aab”Œr` is `[['a', 2], ['b', 1]]`.
 `Œṙ`|Run-length decode. Right inverse of `Œr`.
 `Œs`|Swap case.
 `Œt`|Title case.
+`ŒỤ`|Grade the multidimensional array **z** up, i.e., sort its multidimensional indices by their corresponding values.
 `Œu`|Upper case.
 `ŒP`|Powerset of **z**. May contain duplicates.
 `Œp`|Cartesian product of **z**'s items.
@@ -332,6 +336,8 @@ Symbol|Function
 `œ¿`|Index of permutation **x** in a list of all permutations of **x**'s items sorted by their index in **y**.
 `œ?`|Permutation at index **x** of the items in **y** (where **y** defines the sort order of those items).
 `œc`|Combinations without replacement.
+`œẹ`|Return the multidimensional indices of all occurrences of **y** in **x**.
+`œi`|Find the first multidimensional index of element **y** in **x**. Returns empty list if there are no occurrences.
 `œị`|Element of **y** at multi-dimensional index **x**. If **x** is empty, return **y**. Otherwise, **y** is replaced by its element at index **x[0]** (behaves like `ị`), **x** is replaced by **x[1:]**, and the procedure is repeated.
 `œl`|Trim all elements of **y** from the left side of **x**.
 `œr`|Trim all elements of **y** from the right side of **x**.

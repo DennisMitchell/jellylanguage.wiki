@@ -302,7 +302,7 @@ Symbol|Function
 `ŒĖ`|Multidimensional enumerate.
 `ŒG`|GET request **z**. `http://` is prepended by default.
 `ŒĠ`|Group multidimensional indices by their corresponding values.
-`ŒJ`|Multi-dimensional indices of **z**.
+`ŒJ`|Multidimensional indices of **z**.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).
 `Œg`|Group runs of equal elements.
@@ -324,7 +324,7 @@ Symbol|Function
 `ŒR`|List from &minus;abs(**z**) to abs(**z**) inclusive (shorthand for `Ar@N$`).
 `ŒṘ`|Python's string representation.
 `ŒT`|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.
-`ŒṪ`|Return all multi-dimensional indices of **z** that correspond to truthy elements, with depth 0.
+`ŒṪ`|Return all multidimensional indices of **z** that correspond to truthy elements, with depth 0.
 `ŒV`|Evaluate Python code **z**.
 
 ## `œ` atoms (other dyads)

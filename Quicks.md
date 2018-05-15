@@ -54,7 +54,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `Ƈ` | Filter (alias for `Ðf`). Keep all items that satisfy a condition. | `<condition>Ðf`
 | `Ðḟ` | Filter. Discard all items that satisfy a condition. | `<condition>Ðḟ`
 | `ÐL` | Loop. Repeat until the results are no longer unique. | `<link>ÐL`
-| `Ƭ` | Like `ÐL` (alisas for `ÐĿ`). Collects all intermediate results.
+| `Ƭ` | Like `ÐL` (alias for `ÐĿ`). Collects all intermediate results.
 | `ÐḶ` | Like `ÐL`. Collects all results in the loop.
 | `ÐṂ` | Keep elements with minimal link value; `[e for e in z if link(e) == min(map(link, z))]`. | `<link>ÐṂ`
 | `ÐṀ` | Keep elements with maximal link value; `[e for e in z if link(e) == max(map(link, z))]`. | `<link>ÐṀ`

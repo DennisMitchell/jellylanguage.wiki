@@ -10,7 +10,7 @@ Literal digits together are not added individually, but as a single number. `23`
 
 | Symbol | Description
 |--------|------------
-| ` ` | Token separator.
+| <code>&nbsp;</code> | Token separator.
 | `0` | The literal 0.
 | `1` | The literal 1.
 | `2` | The literal 2.
@@ -40,7 +40,7 @@ The following is a simple description of string literals. A more complete descri
 
 | Symbol | Description | Syntax
 |--------|-------------|-------
-| `<newline>` or `¶` | Starts a new link | `<link><newline><line>`
+| `<newline>` or `¶` | Starts a new link. | `<link><newline><line>`
 | `ø` | Starts a separate niladic chain. | `ø<link>`
 | `µ` | Starts a separate monadic chain. | `µ<link>`
 | `)` | Alias of `µ€`. Maps the chain to the left over its left argument and starts a new monadic chain. | `)<link>`
@@ -51,5 +51,5 @@ The following is a simple description of string literals. A more complete descri
 | `-` | Negative number. Without arguments, `-1`. | `-5`
 | `.` | Decimal number. Without arguments, `0.5`. | `1.2`
 | `,` | Separate elements of a list. If any of the arguments is not a literal, or spaces separate the arguments, `,` will be treated as the "pair" atom instead. | `x,y`
-| `[` | Begins a comma-separated list. | `[2]`
+| `[` | Begins a comma-separated list. Note that `[]` doesn't work as the empty list, use `“”` or `⁸` instead. | `[2]`
 | `]` | Ends a comma-separated list. | `[2]`

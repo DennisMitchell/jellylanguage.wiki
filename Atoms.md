@@ -199,11 +199,11 @@ Symbol|Function
 `ØJ`|Yield Jelly's codepage.
 `ØP`|Pi
 `ØQ`|Qwerty; yield `['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']`.
-`ØV`|Yield `'ṘV'` (a cheat for writing a [quine](http://jelly.tryitonline.net/#code=4oCcw5hW4oCd4bmYVg&input=).)
+`ØV`|Yield `'ṘV'` (a cheat for writing a [quine](https://tio.run/##y0rNyan8//9Rw5zDM8IeNcx9uHNG2P//AA).)
 `ØW`|Word; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_'`
 `ØY`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXZbcdfghjklmnpqrstvwxz'`.
 `Ø[`|Square brackets; yield `'[]'`.
-`Ø^`|Slashes; 
+`Ø^`|Slashes; yield `'/\'`
 `Øa`|Alphabet; yield `'abcdefghijklmnopqrstuvwxyz'`.
 `Øb`|Base64 digits; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'`
 `Øc`|Vowels; yield `'AEIOUaeiou'`.

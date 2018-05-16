@@ -219,8 +219,8 @@ Symbol|Function
 `Ø⁷`|Yield `128` (**2<sup>7</sup>**).
 `ØẠ`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
 `ØỴ`|Consonants; yield `'bcdfghjklmnpqrstvwxz'`.
-`Øỵ`|Vowels; yield `'aeiouy'`.
 `Øẹ`|Vowels; yield `'aeiou'`.
+`Øỵ`|Vowels; yield `'aeiouy'`.
 `ØṖ`|Yield the set of printable ASCII chars.
 `ØẎ`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXZ'`.
 `Øė`|Vowels; yield `'AEIOU'`.

@@ -215,8 +215,16 @@ Symbol|Function
 `Øy`|Vowels; yield `'AEIOUYaeiouy'`.
 `Ø{`|Curly brackets; yield `'{}'`.
 `Ø°`|Yield `360`.
+`Ø⁵`|Yield `250` (Jelly's integer compression base).
 `Ø⁷`|Yield `128` (**2<sup>7</sup>**).
+`ØẠ`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
+`ØỴ`|Consonants; yield `'bcdfghjklmnpqrstvwxz'`.
+`Øỵ`|Vowels; yield `'aeiouy'`.
+`Øẹ`|Vowels; yield `'aeiou'`.
 `ØṖ`|Yield the set of printable ASCII chars.
+`ØẎ`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXZ'`.
+`Øė`|Vowels; yield `'AEIOU'`.
+`Øẏ`|Vowels; yield `'AEIOUY'`.
 
 ## `Æ` atoms (arithmetic monads)
 Symbol|Function
@@ -302,9 +310,12 @@ Symbol|Function
 `ŒĖ`|Multidimensional enumerate.
 `ŒG`|GET request **z**. `http://` is prepended by default.
 `ŒĠ`|Group multidimensional indices by their corresponding values.
+`ŒH`|Split **z** into two halves with similar length.
 `ŒJ`|Multidimensional indices of **z**.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).
+`Œd`|Antidiagonals of a matrix. Starts with the main antidiagonal.
+`Œḍ`|Reconstruct matrix from its antidiagonals.
 `Œg`|Group runs of equal elements.
 `Œl`|Lower case.
 `ŒM`|Return all multidimensional indices of **z** that correspond to maximal elements.
@@ -346,6 +357,8 @@ Symbol|Function
 `œS`|After sleeping for **y** seconds, return **x**.
 `œṣ`|Split **x** around sublists equal to **y**.
 `œċ`|Combinations with replacement.
+`œṖ`|Partition **y** at the indices in **x**.
 `œṗ`|Partition **y** at all truthy indices of **x** (has the shorter alias `k`).
+`œP`|Partition **y** at the indices in **x**, without keeping the borders.
 `œp`|Partition **y** at all truthy indices of **x**, without keeping the borders.
 `œṡ`|Split **x** at the first occurrence of **y**.

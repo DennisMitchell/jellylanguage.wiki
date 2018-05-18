@@ -46,6 +46,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `Ɲ` | Apply a dyadic link or a monadic chain for all pairs of neighboring elements. | `<any>Ɲ`
 | `Ƥ` | Map a link over prefixes, and if given a `<nilad>`, overlapping infixes if positive, or the overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>Ƥ` or `<monad><nilad>Ƥ`
 | `ƙ` | Key. Map a link over the groups formed by identical items. | `<monad>ƙ`
+| `ɼ` | Register. Apply link to `®` then copy to the register and return the result. | `<link>ɼ`
 | `ƭ` | Tie. Cycle through a number of links each time called.
 | `Ɱ` | Each (alias for `Ð€`). Map a link over its right argument. | `<dyad>Ð€`
 | `Ð¡` | Like `¡`. Collects all intermediate results.

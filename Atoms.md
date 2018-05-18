@@ -101,6 +101,7 @@ Symbol|Function
 `Ẇ`|Sublists; all non-empty contiguous slices of **z**.
 `Ẋ`|Shuffle; return a random permutation of **z**.
 `Ẏ`|Tighten; dump all lists inside **z**.
+`Ż`|Prepend `0` to **z**. For integers, return **[0 … z]**.
 `§`|Sum. Vectorizes at depth 1.
 `Ä`|Cumulative sum. Vectorizes at depth 1.
 `‘`|Increment; compute **z + 1**.

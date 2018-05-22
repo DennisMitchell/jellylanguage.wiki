@@ -76,7 +76,7 @@ Symbol|Function
 `Ọ`|Chr; cast to character.
 `Ṛ`|Reverse **z**. Does not vectorize.
 `Ṣ`|Sort the list **z**.
-`Ṭ`|Return a Boolean array with **1**'s at the indices in **z**.
+`Ṭ`|Return a Boolean array with **1**s at the indices in **z**.
 `Ụ`|Grade the list **z** up, i.e., sort its indices by their corresponding values.
 `Ṿ`|Uneval; right inverse of `V`.
 `Ẉ`|Get the length of each element of **z**.
@@ -194,6 +194,8 @@ Symbol|Function
 `Ø<`|Angle brackets; yield `'<>'`.
 `ØA`|Alphabet; yield `'ABCDEFGHIJKLMNOPQRSTUVWXYZ'`.
 `ØB`|Base digits; yield `'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'`.
+`ØḄ`|Consonants; yield `'bcdfghjklmnpqrstvwxyz'`.
+`ØḂ`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZ'`.
 `ØC`|Consonants; yield `'BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz'`.
 `ØD`|Digits; yield `'0123456789'`.
 `ØH`|Hexadecimal digits; yield `'0123456789ABCDEF'`.
@@ -337,6 +339,7 @@ Symbol|Function
 `ŒṘ`|Python's string representation.
 `ŒT`|Format time: Let the last three bits of **z** be `abc`. If `a` is 1, include the time; if `b` is 1, include the minute; if `c` is 1, include the second.
 `ŒṪ`|Return all multidimensional indices of **z** that correspond to truthy elements, with depth 0.
+`ŒṬ`|Return a multidimensional rectangular boolean array with **1**s at the indices in **z**.
 `ŒV`|Evaluate Python code **z**.
 
 ## `œ` atoms (other dyads)

@@ -319,8 +319,8 @@ Symbol|Function
 `Œċ`|Unordered pairs with replacement (`œċ2`).
 `Œd`|Antidiagonals of a matrix. Starts with the main antidiagonal.
 `Œḍ`|Reconstruct matrix from its antidiagonals.
-`Œg`|Group runs of equal elements.
-`Œɠ`|Group run lengths.
+`Œg`|Group runs of equal elements. Vectorizes at depth 1.
+`Œɠ`|Group run lengths. Does not vectorize.
 `Œl`|Lower case.
 `ŒM`|Return all multidimensional indices of **z** that correspond to maximal elements.
 `Œœ`|Odd-even. Same as `s2Z`. `[1, 2, 3, 4]` gives `[[1, 3], [2, 4]]`.

@@ -164,7 +164,7 @@ Symbol|Function
 `ȧ`|Logical AND. Does not vectorize.
 `ḃ`|Convert from integer to bijective base **y**.
 `ċ`|Count the occurrences of **y** in **x**.
-`ḋ`|Dot product of two vectors (real/complex) (alias for `æ.`).
+`ḋ`|Dot product of two vectors (real/complex). Right pads the shorter argument with `0`.
 `ḟ`|Filter; remove the elements from **x** that are in **y**.
 `ḣ`|Head; return `x[:y]`.
 `ṁ`|Mold; reshape the content of **x** like the content of **y**. Reuses the content of **x** if necessary.
@@ -282,7 +282,7 @@ Symbol|Function
 ## `æ` atoms (arithmetic dyads)
 Symbol|Function
 ------|--------
-`æ.`|Dot product of two vectors (real/complex) (has the shorter alias `ḋ`).
+`æ.`|Dot product of two vectors (real/complex). Right pads the shorter argument with `1`.
 `æ×`|Matrix multiplication.
 `æ%`|Symmetric modulo **2y**; map **x** in the interval **(&minus;y, y]**. Try [`100Ræ%4`](https://tio.run/##y0rNyan8/9/QwCDo8DJVk///AQ) to get the hang of it.
 `æ*`|Matrix power.

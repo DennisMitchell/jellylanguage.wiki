@@ -133,7 +133,7 @@ Symbol|Function
 `g`|Greatest common divisor (GCD, HCF).
 `i`|Find the first index of element **y** in list **x**, or **0**.
 `j`|Join list **x** with separator **y**.
-`k`|Partition **y** at all truthy indices of **x** (alias for `œṗ`).
+`k`|Partition **y** after truthy indices of **x**.
 `l`|Logarithm with base **y**.
 `m`|Modular; return every **y** th element of **x**. If **y** is zero, mirror: prepend **x** to its reverse.
 `n`|Not equals. If **x** equals **y**, then **0**, else **1**. Vectorizes.
@@ -364,7 +364,7 @@ Symbol|Function
 `œṣ`|Split **x** around sublists equal to **y**.
 `œċ`|Combinations with replacement.
 `œṖ`|Partition **y** at the indices in **x**.
-`œṗ`|Partition **y** at all truthy indices of **x** (has the shorter alias `k`).
+`œṗ`|Partition **y** before truthy indices of **x**.
 `œP`|Partition **y** at the indices in **x**, without keeping the borders.
-`œp`|Partition **y** at all truthy indices of **x**, without keeping the borders.
+`œp`|Partition **y** at truthy indices of **x**, without keeping the borders.
 `œṡ`|Split **x** at the first occurrence of **y**.

@@ -48,7 +48,7 @@ For now this is just a list of quicks, an explanation will be added later.
 | `ƙ` | Key. Map a link over the groups formed by identical items. | `<monad>ƙ`
 | `ɼ` | Register. Apply link to `®` then copy to the register and return the result. | `<link>ɼ`
 | `ƭ` | Tie. Cycle through a number of links each time called.
-| `Ɱ` | Each (alias for `Ð€`). Map a link over its right argument. | `<dyad>Ð€`
+| `Ɱ` | Each (alias for `Ð€`). Map a link over its right argument. | `<dyad>Ɱ`
 | `Ð¡` | Like `¡`. Collects all intermediate results.
 | `Ð¿` | Like `¿`. Collects all intermediate results.
 | `ÐƤ` | Map a link over suffixes, and if given a `<nilad>`, non-overlapping infixes if positive, or the non-overlapping outfixes of `abs(<nilad>)` if negative. | `<monad>ÐƤ` or `<monad><nilad>ÐƤ`
@@ -59,3 +59,5 @@ For now this is just a list of quicks, an explanation will be added later.
 | `ÐḶ` | Like `ÐL`. Collects all results in the loop.
 | `ÐṂ` | Keep elements with minimal link value; `[e for e in z if link(e) == min(map(link, z))]`. | `<link>ÐṂ`
 | `ÐṀ` | Keep elements with maximal link value; `[e for e in z if link(e) == max(map(link, z))]`. | `<link>ÐṀ`
+| `Ðe` | Apply link to even indices. | `<link>Ðe`
+| `Ðo` | Apply link to odd indices. | `<link>Ðo`

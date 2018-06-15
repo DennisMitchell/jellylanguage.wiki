@@ -43,7 +43,7 @@ The following is a simple description of string literals. A more complete descri
 | `<newline>` or `¶` | Starts a new link. | `<link><newline><line>`
 | `ø` | Starts a separate niladic chain. | `ø<link>`
 | `µ` | Starts a separate monadic chain. | `µ<link>`
-| `)` | Alias of `µ€`. Maps the chain to the left over its left argument and starts a new monadic chain. | `)<link>`
+| `)` | Equivalent to `µ€`. Maps the chain to the left over its left argument. Unlike `µ`, the chain following `)` retains the same left argument as the chain popped by `)`. | `<link>)`
 | `ð` | Starts a separate dyadic chain. | `ð<link>`
 | `ɓ` | Starts a separate dyadic chain with reversed arguments. | `ɓ<link>`
 | `ı` | Complex number. Without arguments, `1j`. | `xıy`

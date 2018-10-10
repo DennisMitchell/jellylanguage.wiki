@@ -173,8 +173,8 @@ Symbol|Function
 `ṙ`|Rotate **x** **y** units to the left.
 `ṡ`|Return all (overlapping) slices of length **y** of **x**.
 `ṫ`|Tail; return `x[y - 1:]`.
-`ẋ`|Repeat list **x** **y** times.
 `ẇ`|Sublist exists; return **1** if **x** is a contiguous sublist of **y**, else **0**.
+`ẋ`|Repeat list **x** **y** times.
 `ż`|Zip; interleave **x** and **y**.
 `«`|Minimum of **x** and **y**.
 `»`|Maximum of **x** and **y**.

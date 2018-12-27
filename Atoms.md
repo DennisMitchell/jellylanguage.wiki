@@ -154,6 +154,7 @@ Symbol|Function
 `ḅ`|Convert from base **y** to integer.
 `ḍ`|If **x** divides **y**, then **1**, else **0**.
 `ẹ`|Return the indices of all occurrences of **y** in **x**.
+`ḥ`|Jelly hash function. **x** contains a magic number (akin to a salt, can also be a base-250 compressed integer as a string) concatenated with a collection of values. If there are more than two items in **x**, all but the first are concatenated into a single collection. If there are two items and the second is a number **N**, the range **[1,N]** is used as the collection. **y** is the input to the hash function. Depending on the resulting hash, an item from the collection is returned.
 `ị`|Return the element of **y** at index **x % len(y)**. If **floor(x)** and **ceil(x)** aren't equal, return the elements of **y** at indices **floor(x) % len(y)** and **ceil(x) % len(y)**.
 `ḷ`|Left argument; return **x**.
 `ṃ`|Base decompression; convert **x** to base length(**y**) then index into **y**.
@@ -315,6 +316,7 @@ Symbol|Function
 `ŒĠ`|Group multidimensional indices by their corresponding values.
 `ŒH`|Split **z** into two halves with similar length.
 `ŒJ`|Multidimensional indices of **z**.
+`Œb`|Like `ŒṖ`, but returns `[[]]` for the empty list.
 `Œc`|Unordered pairs (`œc2`).
 `Œċ`|Unordered pairs with replacement (`œċ2`).
 `Œd`|Antidiagonals of a matrix. Starts with the main antidiagonal.
@@ -347,6 +349,7 @@ Symbol|Function
 ## `œ` atoms (other dyads)
 Symbol|Function
 ------|--------
+`œ!`|Permutations without replacement.
 `œ&`|Multiset intersection.
 `œ-`|Multiset difference.
 `œ^`|Multiset symmetric difference.

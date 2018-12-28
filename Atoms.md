@@ -154,7 +154,7 @@ Symbol|Function
 `ḅ`|Convert from base **y** to integer.
 `ḍ`|If **x** divides **y**, then **1**, else **0**.
 `ẹ`|Return the indices of all occurrences of **y** in **x**.
-`ḥ`|Jelly hash function. **x** contains a magic number (akin to a salt, can also be a base-250 compressed integer as a string) concatenated with a collection of values. If there are more than two items in **x**, all but the first are concatenated into a single collection. If there are two items and the second is a number **N**, the range **[1,N]** is used as the collection. **y** is the input to the hash function. Depending on the resulting hash, an item from the collection is returned.
+`ḥ`|[Jelly hash function](https://github.com/DennisMitchell/jellylanguage/blob/eb57c9de845a9356f1636005f330a419fe7907d5/jelly/interpreter.py#L424). **x** contains a magic number (akin to a salt, can also be a base-250 compressed integer as a string) concatenated with a collection of values. If there are more than two items in **x**, all but the first are concatenated into a single collection. If there are two items and the second is a number **N**, the range **[1,N]** is used as the collection. **y** is the input to the hash function. Depending on the resulting hash, an item from the collection is returned.
 `ị`|Return the element of **y** at index **x % len(y)**. If **floor(x)** and **ceil(x)** aren't equal, return the elements of **y** at indices **floor(x) % len(y)** and **ceil(x) % len(y)**.
 `ḷ`|Left argument; return **x**.
 `ṃ`|Base decompression; convert **x** to base length(**y**) then index into **y**.

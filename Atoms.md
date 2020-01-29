@@ -106,7 +106,6 @@ Symbol|Function
 `Ä`|Cumulative sum. Vectorizes at depth 1.
 `‘`|Increment; compute **z + 1**.
 `’`|Decrement; compute **z &minus; 1**.
-`ȷ`|10 ^ z.
 
 ## Single-byte dyads
 Symbol|Function

@@ -142,6 +142,15 @@ Then the following patterns are matched against, from top to bottom:
 * Then, we chop off `×`, matching the fifth pattern, and get `v = (ω+ω²)×ω`.
 * The chain is now empty, so `(ω+ω²)×ω` is our final result.
 
+----
+
+#### Leading constant chains
+Sometimes, for certain chain-parsing patterns to match, a certain part of the chain had to consist of a nilad, followed by a list of monads and dyad–nilad/nilad–dyad pairs. In other words, the arities of the chain segment had to match the regex `^0(1|02|20)*`. Such a chain is a *leading constant chain* (LCC): it starts with a nilad that can't possibly be part of a dyad–nilad pair, and, therefore, must imply a new constant value. For example: `5` is a LCC, but `5+` isn’t.
+
+They will come up in a few more places, so keep them in mind. Moving on!
+
+----
+
 ### 4.3&emsp;Dyadic chains
 
 These are basically like monadic chains, but this time, there are two arguments, `λ` (left) and `ρ` (right).
@@ -175,15 +184,6 @@ This time, the patterns are
 > * Then, we chop off `×÷`, matching the second pattern, and get `V = (λ+ρ)×(λ÷ρ)`.
 > * Then, we chop off `H`, matching the sixth pattern, and get `V = (λ+ρ)×(λ÷ρ)÷2`.
 > * The chain is now empty, so we’re done.
-
-----
-
-#### Leading constant chains
-A little aside: you might be wondering about that weird condition on the tail of the chain we ran into. We specified that for certain chain-parsing patterns to match, a certain part of the chain had to consist of a nilad, followed by a list of monads and dyad–nilad/nilad–dyad pairs. In other words, the arities of the chain segment had to match the regex `^0(1|02|20)*`. Such a chain is a *leading constant chain* (LCC): it starts with a nilad that can't possibly be part of a dyad–nilad pair, and, therefore, must imply a new constant value. For example: `5` is a LCC, but `5+` isn’t.
-
-They will come up in a few more places, so keep them in mind. Moving on!
-
-----
 
 ## 5&emsp;Multi-chain links
 

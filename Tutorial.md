@@ -138,8 +138,8 @@ Then the following patterns are matched against, from top to bottom:
 > Let’s try this out on the chain `+²×`.
 
 > * `+` isn’t a nilad, so we start out at `v = ω`.
-* Then, we chop off `+²`, matching the second pattern, and get `v = ω+ω²`.
-* Then, we chop off `×`, matching the fifth pattern, and get `v = (ω+ω²)×ω`.
+* Then, we chop off `+²`, matching the first pattern, and get `v = ω+ω²`.
+* Then, we chop off `×`, matching the fourth pattern, and get `v = (ω+ω²)×ω`.
 * The chain is now empty, so `(ω+ω²)×ω` is our final result.
 
 ----

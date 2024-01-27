@@ -24,7 +24,7 @@ Jelly programming, then, is essentially the art of learning these rules well, an
 
 Each line in a Jelly program is a *link definition*. Links are basically functions. The bottom line represents “`main`”: it's the link that gets evaluated using the arguments passed on the command line.
 
-All links but the last one, then, are function definitions: you can refer to them using quicks, which we’ll elaborate on later. For example, `ç` is *“the link above this one, as a binary operator (dyad)”* (“above” really means “the line above”). Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which computes the square of the sum of its arguments (here, we have several arguments, so our main link is a dyadic chain):
+All links but the last one, then, are function definitions: you can refer to them using quicks, which we’ll elaborate on later. For example, `ç` is *“the link above this one, as a binary operator (dyad)”* (“above” really means “the line above”). Consider this [example program](http://jelly.tryitonline.net/#code=KwrDp8Ky&input=&args=Mw+NQ), which, with two or more arguments, it computes the square of the sum of its arguments (here, we have several arguments, so our main link is a dyadic chain):
 
     +
     ç²

@@ -195,7 +195,7 @@ Consider this program:
 
 That’s *complement plus half*. It takes an input value `n` and calculates `(1-n)+(n/2)`. Not too exciting, I know. But the structure is really like this:
 
-<img align="center" alt="Structure of C+H" src="http://i.stack.imgur.com/r8LSq.png" />
+<img align="center" alt="Structure of C+H" src="http://i.sstatic.net/r8LSq.png" />
 
 The link we wrote is, itself, actually a chain containing a single chain.
 
@@ -203,7 +203,7 @@ Suppose that we want to calculate `(1-n)+(1-n)(n/2)` instead. The dyadic chain `
 
 We want Jelly to treat `+×` as a unit, and make a 1,2,1-chain of the sub-chains `C`, `+×`, and `H`. **Multi-chain links** let us do just that! To construct them, we use the **chain separators** `øµðɓ`: in the image above, they would introduce a new blue rectangle, of arity 0, 1, 2 and 2<sup>\*</sup>, respectively. In our case, we can group the chains the way we want by writing `Cð+×µH`:
 
-<img align="center" alt="Structure of Cð+×µH" src="http://i.stack.imgur.com/GWGS5.png" />
+<img align="center" alt="Structure of Cð+×µH" src="http://i.sstatic.net/GWGS5.png" />
 
 There’s no way to nest these things even further. You’ll have to define multiple links, instead.
 

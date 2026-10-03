@@ -90,7 +90,7 @@ Symbol|Function
 `Ḟ`|Floor; round **z** down to the nearest integer. Real part for complex **z**.
 `Ġ`|Group the indices of **z** by their corresponding values.
 `Ḣ`|Head; pop and return the first element of **z**. Modifies **z**.
-`İ`|Inverse;Reciprocal; compute **1 ÷ z**.
+`İ`|Inverse / Reciprocal; compute **1 ÷ z**.
 `Ṁ`|Maximum.
 `Ṅ`|Print **z** and a linefeed. Returns **z**.
 `Ȯ`|Print **z**. Returns **z**.
